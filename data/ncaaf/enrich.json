@@ -149,10 +149,10 @@
   "away_rank": 99,
   "away_short": "Kennesaw St",
   "city": "Bowling Green",
-  "clock": "0:19",
+  "clock": "0:00",
   "conf_comp": true,
-  "detail": "0:19 - 3rd",
-  "down": null,
+  "detail": "End of 3rd",
+  "down": "2nd & 10 at KENN 25",
   "espn_id": "401870804",
   "final": false,
   "home_abbr": "WKU",
@@ -164,7 +164,7 @@
    {
     "cat": "PASS",
     "team": "home",
-    "val": "19/24, 216 YDS, 2 TD",
+    "val": "21/26, 228 YDS, 2 TD",
     "who": "B. Glenn"
    },
    {
@@ -192,9 +192,9 @@
   ],
   "neutral": false,
   "period": 3,
-  "poss": null,
+  "poss": "away",
   "redzone": false,
-  "spot": null,
+  "spot": "KENN 25",
   "state": "KY",
   "status": "In Progress",
   "venue": "Houchens Industries-L.T. Smith Stadium"
@@ -317,14 +317,14 @@
   "away_rank": 99,
   "away_short": "Tulane",
   "city": "Tampa",
-  "clock": "10:12",
+  "clock": "9:41",
   "conf_comp": true,
-  "detail": "10:12 - 1st",
-  "down": "3rd & 5 at TULN 12",
+  "detail": "9:41 - 1st",
+  "down": "1st & 10 at TULN 25",
   "espn_id": "401862839",
   "final": false,
   "home_abbr": "USF",
-  "home_r": "0",
+  "home_r": "3",
   "home_rank": 99,
   "home_short": "South Florida",
   "in_play": true,
@@ -352,13 +352,13 @@
    0.0
   ],
   "line_home": [
-   0.0
+   3.0
   ],
   "neutral": false,
   "period": 1,
-  "poss": "home",
-  "redzone": true,
-  "spot": "TULN 12",
+  "poss": null,
+  "redzone": false,
+  "spot": "TULN 25",
   "state": "FL",
   "status": "In Progress",
   "venue": "Raymond James Stadium"
@@ -743,10 +743,10 @@
   "away_rank": 99,
   "away_short": "Duke",
   "city": "Winston-Salem",
-  "clock": "13:16",
+  "clock": "10:57",
   "conf_comp": true,
-  "detail": "13:16 - 1st",
-  "down": "1st & 10 at 50",
+  "detail": "10:57 - 1st",
+  "down": null,
   "espn_id": "401858312",
   "final": false,
   "home_abbr": "WAKE",
@@ -757,21 +757,21 @@
   "leaders": [
    {
     "cat": "PASS",
-    "team": "away",
-    "val": "1/3, 12 YDS",
-    "who": "W. Eget"
+    "team": "home",
+    "val": "2/3, 23 YDS",
+    "who": "G. Lopez"
    },
    {
     "cat": "RUSH",
-    "team": "away",
-    "val": "2 CAR, 0 YDS",
-    "who": "N. Sheppard"
+    "team": "home",
+    "val": "1 CAR, 4 YDS",
+    "who": "D. Lawrence"
    },
    {
     "cat": "REC",
-    "team": "away",
+    "team": "home",
     "val": "1 REC, 12 YDS",
-    "who": "J. Hasley"
+    "who": "K. Shanks"
    }
   ],
   "line_away": [
@@ -782,9 +782,9 @@
   ],
   "neutral": false,
   "period": 1,
-  "poss": "home",
+  "poss": "away",
   "redzone": false,
-  "spot": "50",
+  "spot": null,
   "state": "NC",
   "status": "In Progress",
   "venue": "Allegacy Federal Credit Union Stadium"
@@ -1187,14 +1187,14 @@
   "away_rank": 99,
   "away_short": "Troy",
   "city": "Jonesboro",
-  "clock": "11:16",
+  "clock": "8:57",
   "conf_comp": true,
-  "detail": "11:16 - 2nd",
-  "down": "1st & 10 at TROY 22",
+  "detail": "8:57 - 2nd",
+  "down": null,
   "espn_id": "401869939",
   "final": false,
   "home_abbr": "ARST",
-  "home_r": "0",
+  "home_r": "7",
   "home_rank": 99,
   "home_short": "Arkansas St",
   "in_play": true,
@@ -1224,13 +1224,13 @@
   ],
   "line_home": [
    0.0,
-   0.0
+   7.0
   ],
   "neutral": false,
   "period": 2,
-  "poss": "home",
+  "poss": null,
   "redzone": false,
-  "spot": "TROY 22",
+  "spot": null,
   "state": "AR",
   "status": "In Progress",
   "venue": "Centennial Bank Stadium"
@@ -1715,10 +1715,10 @@
   "away_rank": 99,
   "away_short": "Cincinnati",
   "city": "Provo",
-  "clock": "14:43",
+  "clock": "11:08",
   "conf_comp": true,
-  "detail": "14:43 - 1st",
-  "down": null,
+  "detail": "11:08 - 1st",
+  "down": "2nd & 5 at BYU 28",
   "espn_id": "401856876",
   "final": false,
   "home_abbr": "BYU",
@@ -1732,6 +1732,12 @@
     "team": "home",
     "val": "1/1, 77 YDS, 1 TD",
     "who": "B. Bachmeier"
+   },
+   {
+    "cat": "RUSH",
+    "team": "away",
+    "val": "3 CAR, 32 YDS",
+    "who": "C. Tabb"
    },
    {
     "cat": "REC",
@@ -1748,9 +1754,9 @@
   ],
   "neutral": false,
   "period": 1,
-  "poss": null,
+  "poss": "away",
   "redzone": false,
-  "spot": null,
+  "spot": "BYU 28",
   "state": "UT",
   "status": "In Progress",
   "venue": "LaVell Edwards Stadium"
@@ -1815,10 +1821,10 @@
   "away_rank": 99,
   "away_short": "South Carolina",
   "city": "Clemson",
-  "clock": "3:33",
+  "clock": "0:00",
   "conf_comp": false,
-  "detail": "3:33 - 1st",
-  "down": "3rd & 13 at SC 39",
+  "detail": "End of 1st",
+  "down": "1st & 10 at CLEM 41",
   "espn_id": "401856764",
   "final": false,
   "home_abbr": "CLEM",
@@ -1830,19 +1836,19 @@
    {
     "cat": "PASS",
     "team": "home",
-    "val": "4/6, 48 YDS",
+    "val": "6/8, 67 YDS",
     "who": "T. Pearman"
    },
    {
     "cat": "RUSH",
     "team": "home",
-    "val": "2 CAR, 12 YDS",
+    "val": "4 CAR, 20 YDS",
     "who": "J. Green"
    },
    {
     "cat": "REC",
     "team": "home",
-    "val": "2 REC, 34 YDS",
+    "val": "3 REC, 44 YDS",
     "who": "G. Sellars III"
    }
   ],
@@ -1854,9 +1860,9 @@
   ],
   "neutral": false,
   "period": 1,
-  "poss": "away",
+  "poss": "home",
   "redzone": false,
-  "spot": "SC 39",
+  "spot": "CLEM 41",
   "state": "SC",
   "status": "In Progress",
   "venue": "Memorial Stadium (Clemson, SC)"
@@ -2229,14 +2235,14 @@
   "away_rank": 99,
   "away_short": "Penn State",
   "city": "College Park",
-  "clock": "13:14",
+  "clock": "12:53",
   "conf_comp": true,
-  "detail": "13:14 - 1st",
+  "detail": "12:53 - 1st",
   "down": null,
   "espn_id": "401858539",
   "final": false,
   "home_abbr": "MD",
-  "home_r": "0",
+  "home_r": "7",
   "home_rank": 99,
   "home_short": "Maryland",
   "in_play": true,
@@ -2244,7 +2250,7 @@
    {
     "cat": "PASS",
     "team": "home",
-    "val": "3/4, 65 YDS",
+    "val": "4/5, 71 YDS, 1 TD",
     "who": "M. Washington"
    },
    {
@@ -2256,7 +2262,7 @@
    {
     "cat": "REC",
     "team": "home",
-    "val": "1 REC, 39 YDS",
+    "val": "2 REC, 45 YDS, 1 TD",
     "who": "K. Webb"
    }
   ],
@@ -2264,12 +2270,12 @@
    0.0
   ],
   "line_home": [
-   0.0
+   7.0
   ],
   "neutral": false,
   "period": 1,
-  "poss": "home",
-  "redzone": true,
+  "poss": null,
+  "redzone": false,
   "spot": null,
   "state": "MD",
   "status": "In Progress",
@@ -2445,10 +2451,10 @@
   "away_rank": 99,
   "away_short": "Southern Miss",
   "city": "Norfolk",
-  "clock": "11:03",
+  "clock": "8:33",
   "conf_comp": true,
-  "detail": "11:03 - 4th",
-  "down": "1st & 10 at USM 13",
+  "detail": "8:33 - 4th",
+  "down": "1st & Goal at ODU 9",
   "espn_id": "401871103",
   "final": false,
   "home_abbr": "ODU",
@@ -2460,20 +2466,20 @@
    {
     "cat": "PASS",
     "team": "away",
-    "val": "18/27, 228 YDS, 1 TD",
+    "val": "20/30, 290 YDS, 1 TD",
     "who": "J. White"
    },
    {
     "cat": "RUSH",
-    "team": "home",
-    "val": "14 CAR, 44 YDS",
-    "who": "M. James"
+    "team": "away",
+    "val": "16 CAR, 54 YDS",
+    "who": "S. Robinson"
    },
    {
     "cat": "REC",
-    "team": "home",
-    "val": "9 REC, 95 YDS",
-    "who": "L. Haughton Jr."
+    "team": "away",
+    "val": "7 REC, 153 YDS",
+    "who": "M. Sanders"
    }
   ],
   "line_away": [
@@ -2490,9 +2496,9 @@
   ],
   "neutral": false,
   "period": 4,
-  "poss": null,
-  "redzone": false,
-  "spot": "USM 13",
+  "poss": "away",
+  "redzone": true,
+  "spot": "ODU 9",
   "state": "VA",
   "status": "In Progress",
   "venue": "S.B. Ballard Stadium"
@@ -2551,10 +2557,10 @@
   "away_rank": 15,
   "away_short": "USC",
   "city": "Pasadena",
-  "clock": "13:48",
+  "clock": "10:26",
   "conf_comp": true,
-  "detail": "13:48 - 1st",
-  "down": "2nd & 9 at UCLA 45",
+  "detail": "10:26 - 1st",
+  "down": "3rd & 2 at UCLA 9",
   "espn_id": "401858543",
   "final": false,
   "home_abbr": "UCLA",
@@ -2566,13 +2572,13 @@
    {
     "cat": "PASS",
     "team": "away",
-    "val": "1/2, 29 YDS",
+    "val": "5/6, 67 YDS",
     "who": "J. Maiava"
    },
    {
     "cat": "RUSH",
     "team": "away",
-    "val": "1 CAR, 1 YDS",
+    "val": "2 CAR, 9 YDS",
     "who": "K. Miller"
    },
    {
@@ -2591,8 +2597,8 @@
   "neutral": false,
   "period": 1,
   "poss": "away",
-  "redzone": false,
-  "spot": "UCLA 45",
+  "redzone": true,
+  "spot": "UCLA 9",
   "state": "CA",
   "status": "In Progress",
   "venue": "Rose Bowl"
@@ -2651,14 +2657,14 @@
   "away_rank": 99,
   "away_short": "UMass",
   "city": "Bowling Green",
-  "clock": "9:40",
+  "clock": "8:53",
   "conf_comp": true,
-  "detail": "9:40 - 1st",
-  "down": "4th & 12 at BGSU 38",
+  "detail": "8:53 - 1st",
+  "down": null,
   "espn_id": "401866475",
   "final": false,
   "home_abbr": "BGSU",
-  "home_r": "0",
+  "home_r": "7",
   "home_rank": 99,
   "home_short": "Bowling Green",
   "in_play": true,
@@ -2686,13 +2692,13 @@
    0.0
   ],
   "line_home": [
-   0.0
+   7.0
   ],
   "neutral": false,
   "period": 1,
-  "poss": "away",
+  "poss": null,
   "redzone": false,
-  "spot": "BGSU 38",
+  "spot": null,
   "state": "OH",
   "status": "In Progress",
   "venue": "Doyt L. Perry Stadium"
@@ -2761,10 +2767,10 @@
   "away_rank": 99,
   "away_short": "Marshall",
   "city": "Monroe",
-  "clock": "8:20",
+  "clock": "4:33",
   "conf_comp": true,
-  "detail": "8:20 - 4th",
-  "down": null,
+  "detail": "4:33 - 4th",
+  "down": "2nd & 8 at ULM 27",
   "espn_id": "401871102",
   "final": false,
   "home_abbr": "ULM",
@@ -2782,7 +2788,7 @@
    {
     "cat": "RUSH",
     "team": "away",
-    "val": "11 CAR, 74 YDS, 1 TD",
+    "val": "13 CAR, 96 YDS, 1 TD",
     "who": "T. Lester"
    },
    {
@@ -2806,9 +2812,9 @@
   ],
   "neutral": false,
   "period": 4,
-  "poss": null,
+  "poss": "away",
   "redzone": false,
-  "spot": null,
+  "spot": "ULM 27",
   "state": "LA",
   "status": "In Progress",
   "venue": "Malone Stadium"
@@ -2877,10 +2883,10 @@
   "away_rank": 99,
   "away_short": "Jax State",
   "city": "Newark",
-  "clock": "11:24",
+  "clock": "9:31",
   "conf_comp": true,
-  "detail": "11:24 - 1st",
-  "down": null,
+  "detail": "9:31 - 1st",
+  "down": "1st & 10 at JXST 39",
   "espn_id": "401871062",
   "final": false,
   "home_abbr": "DEL",
@@ -2916,9 +2922,9 @@
   ],
   "neutral": false,
   "period": 1,
-  "poss": null,
+  "poss": "away",
   "redzone": false,
-  "spot": null,
+  "spot": "JXST 39",
   "state": "DE",
   "status": "In Progress",
   "venue": "Delaware Stadium"
@@ -3093,10 +3099,10 @@
   "away_rank": 99,
   "away_short": "Louisiana",
   "city": "Atlanta",
-  "clock": "0:00",
+  "clock": "12:19",
   "conf_comp": true,
-  "detail": "Halftime",
-  "down": null,
+  "detail": "12:19 - 3rd",
+  "down": "1st & 10 at GAST 37",
   "espn_id": "401869959",
   "final": false,
   "home_abbr": "GAST",
@@ -3126,19 +3132,21 @@
   ],
   "line_away": [
    7.0,
-   3.0
+   3.0,
+   0.0
   ],
   "line_home": [
    7.0,
-   17.0
+   17.0,
+   0.0
   ],
   "neutral": false,
-  "period": 2,
-  "poss": null,
-  "redzone": true,
-  "spot": null,
+  "period": 3,
+  "poss": "away",
+  "redzone": false,
+  "spot": "GAST 37",
   "state": "GA",
-  "status": "Halftime",
+  "status": "In Progress",
   "venue": "Center Parc Stadium"
  },
  "c58a68d46da0d0748169156702f9b4d5": {
@@ -3205,10 +3213,10 @@
   "away_rank": 99,
   "away_short": "LSU",
   "city": "Fayetteville",
-  "clock": "12:19",
+  "clock": "8:44",
   "conf_comp": true,
-  "detail": "12:19 - 4th",
-  "down": "2nd & 6 at LSU 47",
+  "detail": "8:44 - 4th",
+  "down": null,
   "espn_id": "401856758",
   "final": false,
   "home_abbr": "ARK",
@@ -3250,9 +3258,9 @@
   ],
   "neutral": false,
   "period": 4,
-  "poss": "home",
-  "redzone": false,
-  "spot": "LSU 47",
+  "poss": "away",
+  "redzone": true,
+  "spot": null,
   "state": "AR",
   "status": "In Progress",
   "venue": "Donald W. Reynolds Razorback Stadium"
@@ -3317,14 +3325,14 @@
  },
  "e55fde0bfbebc4cfd4ccc010b0e858b4": {
   "away_abbr": "SMU",
-  "away_r": "0",
+  "away_r": "7",
   "away_rank": 99,
   "away_short": "SMU",
   "city": "Stanford",
-  "clock": "12:40",
+  "clock": "12:37",
   "conf_comp": true,
-  "detail": "12:40 - 1st",
-  "down": "1st & Goal at STAN 4",
+  "detail": "12:37 - 1st",
+  "down": "1st & 10 at STAN 25",
   "espn_id": "401858316",
   "final": false,
   "home_abbr": "STAN",
@@ -3342,7 +3350,7 @@
    {
     "cat": "RUSH",
     "team": "away",
-    "val": "2 CAR, 11 YDS",
+    "val": "2 CAR, 15 YDS, 1 TD",
     "who": "D. Green"
    },
    {
@@ -3353,16 +3361,16 @@
    }
   ],
   "line_away": [
-   0.0
+   7.0
   ],
   "line_home": [
    0.0
   ],
   "neutral": false,
   "period": 1,
-  "poss": "away",
-  "redzone": true,
-  "spot": "STAN 4",
+  "poss": null,
+  "redzone": false,
+  "spot": "STAN 25",
   "state": "CA",
   "status": "In Progress",
   "venue": "Stanford Stadium"
@@ -3533,10 +3541,10 @@
   "away_rank": 99,
   "away_short": "UTEP",
   "city": "Dekalb",
-  "clock": "12:24",
+  "clock": "10:37",
   "conf_comp": true,
-  "detail": "12:24 - 1st",
-  "down": "1st & 10 at NIU 45",
+  "detail": "10:37 - 1st",
+  "down": null,
   "espn_id": "401864550",
   "final": false,
   "home_abbr": "NIU",
@@ -3547,15 +3555,21 @@
   "leaders": [
    {
     "cat": "PASS",
-    "team": "away",
-    "val": "2, 0 YDS",
-    "who": "R. Moore III"
+    "team": "home",
+    "val": "3/4, 14 YDS",
+    "who": "T. Dickens"
    },
    {
     "cat": "RUSH",
     "team": "away",
     "val": "2 CAR, 6 YDS",
-    "who": "T. Jones"
+    "who": "R. Moore III"
+   },
+   {
+    "cat": "REC",
+    "team": "home",
+    "val": "1 REC, 12 YDS",
+    "who": "G. Dimopoulos"
    }
   ],
   "line_away": [
@@ -3566,9 +3580,9 @@
   ],
   "neutral": false,
   "period": 1,
-  "poss": "home",
+  "poss": "away",
   "redzone": false,
-  "spot": "NIU 45",
+  "spot": null,
   "state": "IL",
   "status": "In Progress",
   "venue": "Huskie Stadium"
@@ -3637,10 +3651,10 @@
   "away_rank": 99,
   "away_short": "Virginia",
   "city": "Blacksburg",
-  "clock": "3:59",
+  "clock": "1:44",
   "conf_comp": true,
-  "detail": "3:59 - 1st",
-  "down": "1st & 10 at VT 30",
+  "detail": "1:44 - 1st",
+  "down": "1st & Goal at VT 6",
   "espn_id": "401858317",
   "final": false,
   "home_abbr": "VT",
@@ -3652,7 +3666,7 @@
    {
     "cat": "PASS",
     "team": "away",
-    "val": "4/8, 43 YDS",
+    "val": "5/9, 53 YDS",
     "who": "B. Pribula"
    },
    {
@@ -3677,8 +3691,8 @@
   "neutral": false,
   "period": 1,
   "poss": "away",
-  "redzone": false,
-  "spot": "VT 30",
+  "redzone": true,
+  "spot": "VT 6",
   "state": "VA",
   "status": "In Progress",
   "venue": "Lane Stadium"
