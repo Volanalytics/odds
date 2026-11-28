@@ -149,10 +149,10 @@
   "away_rank": 99,
   "away_short": "Kennesaw St",
   "city": "Bowling Green",
-  "clock": "12:17",
+  "clock": "11:57",
   "conf_comp": true,
-  "detail": "12:17 - 2nd",
-  "down": "3rd & 10 at KENN 31",
+  "detail": "11:57 - 2nd",
+  "down": "1st & 10 at WKU 19",
   "espn_id": "401870804",
   "final": false,
   "home_abbr": "WKU",
@@ -190,9 +190,9 @@
   ],
   "neutral": false,
   "period": 2,
-  "poss": "away",
+  "poss": "home",
   "redzone": false,
-  "spot": "KENN 31",
+  "spot": "WKU 19",
   "state": "KY",
   "status": "In Progress",
   "venue": "Houchens Industries-L.T. Smith Stadium"
@@ -353,14 +353,14 @@
  },
  "2981442fcc9375220d0f7959bcd9c084": {
   "away_abbr": "FAU",
-  "away_r": "14",
+  "away_r": "20",
   "away_rank": 99,
   "away_short": "FAU",
   "city": "Greenville",
-  "clock": "0:00",
+  "clock": "12:46",
   "conf_comp": true,
-  "detail": "End of 1st",
-  "down": "2nd & 10 at ECU 14",
+  "detail": "12:46 - 2nd",
+  "down": null,
   "espn_id": "401862837",
   "final": false,
   "home_abbr": "ECU",
@@ -389,16 +389,18 @@
    }
   ],
   "line_away": [
-   14.0
+   14.0,
+   6.0
   ],
   "line_home": [
-   7.0
+   7.0,
+   0.0
   ],
   "neutral": false,
-  "period": 1,
-  "poss": "away",
+  "period": 2,
+  "poss": null,
   "redzone": true,
-  "spot": "ECU 14",
+  "spot": null,
   "state": "NC",
   "status": "In Progress",
   "venue": "Dowdy-Ficklen Stadium"
@@ -409,14 +411,14 @@
   "away_rank": 99,
   "away_short": "Louisiana Tech",
   "city": "Statesboro",
-  "clock": "0:00",
+  "clock": "13:43",
   "conf_comp": true,
-  "detail": "Halftime",
+  "detail": "13:43 - 3rd",
   "down": null,
   "espn_id": "401869954",
   "final": false,
   "home_abbr": "GASO",
-  "home_r": "24",
+  "home_r": "31",
   "home_rank": 99,
   "home_short": "GA Southern",
   "in_play": true,
@@ -424,14 +426,14 @@
    {
     "cat": "PASS",
     "team": "home",
-    "val": "12/15, 135 YDS",
+    "val": "14/17, 161 YDS",
     "who": "M. Johnson"
    },
    {
     "cat": "RUSH",
-    "team": "away",
-    "val": "2 CAR, 24 YDS",
-    "who": "R. Hurt"
+    "team": "home",
+    "val": "1 CAR, 54 YDS, 1 TD",
+    "who": "W. Bryan"
    },
    {
     "cat": "REC",
@@ -448,15 +450,15 @@
   "line_home": [
    3.0,
    21.0,
-   0.0
+   7.0
   ],
   "neutral": false,
-  "period": 2,
+  "period": 3,
   "poss": null,
-  "redzone": true,
+  "redzone": false,
   "spot": null,
   "state": "GA",
-  "status": "Halftime",
+  "status": "In Progress",
   "venue": "Allen E. Paulson Stadium"
  },
  "2e180a350fe1c67db1b12cf36a1c1324": {
@@ -875,10 +877,10 @@
   "away_rank": 99,
   "away_short": "UConn",
   "city": "Laramie",
-  "clock": "10:06",
+  "clock": "8:38",
   "conf_comp": false,
-  "detail": "10:06 - 3rd",
-  "down": "2nd & Goal at WYO 3",
+  "detail": "8:38 - 3rd",
+  "down": "2nd & 3 at WYO 11",
   "espn_id": "401861969",
   "final": false,
   "home_abbr": "WYO",
@@ -890,13 +892,13 @@
    {
     "cat": "PASS",
     "team": "away",
-    "val": "13/18, 194 YDS",
+    "val": "13/19, 194 YDS, 1 INT",
     "who": "K. Osborne"
    },
    {
     "cat": "RUSH",
     "team": "away",
-    "val": "8 CAR, 64 YDS, 1 TD",
+    "val": "9 CAR, 65 YDS, 1 TD",
     "who": "C. Bowers"
    },
    {
@@ -918,9 +920,9 @@
   ],
   "neutral": false,
   "period": 3,
-  "poss": "away",
-  "redzone": true,
-  "spot": "WYO 3",
+  "poss": "home",
+  "redzone": false,
+  "spot": "WYO 11",
   "state": "WY",
   "status": "In Progress",
   "venue": "War Memorial Stadium"
@@ -1601,10 +1603,10 @@
   "away_rank": 19,
   "away_short": "Louisville",
   "city": "Lexington",
-  "clock": "12:36",
+  "clock": "11:19",
   "conf_comp": false,
-  "detail": "12:36 - 3rd",
-  "down": "4th & 6 at LOU 35",
+  "detail": "11:19 - 3rd",
+  "down": "2nd & 6 at UK 37",
   "espn_id": "401856761",
   "final": false,
   "home_abbr": "UK",
@@ -1616,13 +1618,13 @@
    {
     "cat": "PASS",
     "team": "away",
-    "val": "15/24, 100 YDS, 1 TD",
+    "val": "16/24, 106 YDS, 1 TD",
     "who": "L. Kienholz"
    },
    {
     "cat": "RUSH",
     "team": "away",
-    "val": "6 CAR, 37 YDS",
+    "val": "7 CAR, 55 YDS",
     "who": "L. Kienholz"
    },
    {
@@ -1646,7 +1648,7 @@
   "period": 3,
   "poss": "away",
   "redzone": false,
-  "spot": "LOU 35",
+  "spot": "UK 37",
   "state": "KY",
   "status": "In Progress",
   "venue": "Kroger Field"
@@ -2099,14 +2101,14 @@
   "away_rank": 99,
   "away_short": "NC State",
   "city": "Chapel Hill",
-  "clock": "12:56",
+  "clock": "12:29",
   "conf_comp": true,
-  "detail": "12:56 - 3rd",
-  "down": "3rd & 14 at NCSU 42",
+  "detail": "12:29 - 3rd",
+  "down": null,
   "espn_id": "401858313",
   "final": false,
   "home_abbr": "UNC",
-  "home_r": "21",
+  "home_r": "28",
   "home_rank": 99,
   "home_short": "North Carolina",
   "in_play": true,
@@ -2114,20 +2116,20 @@
    {
     "cat": "PASS",
     "team": "home",
-    "val": "11/18, 236 YDS, 2 TD",
+    "val": "12/19, 262 YDS, 2 TD",
     "who": "T. Burgess"
    },
    {
     "cat": "RUSH",
     "team": "home",
-    "val": "5 CAR, 28 YDS",
+    "val": "6 CAR, 29 YDS, 1 TD",
     "who": "B. Hall"
    },
    {
     "cat": "REC",
     "team": "home",
-    "val": "5 REC, 93 YDS, 1 TD",
-    "who": "T. Kekahuna"
+    "val": "4 REC, 111 YDS, 1 TD",
+    "who": "J. Shipp"
    }
   ],
   "line_away": [
@@ -2138,13 +2140,13 @@
   "line_home": [
    14.0,
    0.0,
-   7.0
+   14.0
   ],
   "neutral": false,
   "period": 3,
-  "poss": "away",
+  "poss": null,
   "redzone": false,
-  "spot": "NCSU 42",
+  "spot": null,
   "state": "NC",
   "status": "In Progress",
   "venue": "Kenan Stadium"
@@ -2367,10 +2369,10 @@
   "away_rank": 99,
   "away_short": "Southern Miss",
   "city": "Norfolk",
-  "clock": "9:07",
+  "clock": "7:43",
   "conf_comp": true,
-  "detail": "9:07 - 2nd",
-  "down": "4th & 4 at ODU 33",
+  "detail": "7:43 - 2nd",
+  "down": "4th & 3 at ODU 40",
   "espn_id": "401871103",
   "final": false,
   "home_abbr": "ODU",
@@ -2408,9 +2410,9 @@
   ],
   "neutral": false,
   "period": 2,
-  "poss": "away",
+  "poss": "home",
   "redzone": false,
-  "spot": "ODU 33",
+  "spot": "ODU 40",
   "state": "VA",
   "status": "In Progress",
   "venue": "S.B. Ballard Stadium"
@@ -2671,10 +2673,10 @@
   "away_rank": 99,
   "away_short": "Marshall",
   "city": "Monroe",
-  "clock": "9:46",
+  "clock": "7:10",
   "conf_comp": true,
-  "detail": "9:46 - 2nd",
-  "down": null,
+  "detail": "7:10 - 2nd",
+  "down": "1st & 10 at MRSH 35",
   "espn_id": "401871102",
   "final": false,
   "home_abbr": "ULM",
@@ -2686,7 +2688,7 @@
    {
     "cat": "PASS",
     "team": "home",
-    "val": "7/9, 50 YDS",
+    "val": "9/11, 60 YDS",
     "who": "A. Carlisle"
    },
    {
@@ -2712,9 +2714,9 @@
   ],
   "neutral": false,
   "period": 2,
-  "poss": "home",
+  "poss": "away",
   "redzone": false,
-  "spot": null,
+  "spot": "MRSH 35",
   "state": "LA",
   "status": "In Progress",
   "venue": "Malone Stadium"
@@ -2725,10 +2727,10 @@
   "away_rank": 99,
   "away_short": "Navy",
   "city": "Charlotte",
-  "clock": "9:13",
+  "clock": "4:41",
   "conf_comp": true,
-  "detail": "9:13 - 3rd",
-  "down": "1st & 10 at NAVY 20",
+  "detail": "4:41 - 3rd",
+  "down": "2nd & 1 at CLT 32",
   "espn_id": "401862842",
   "final": false,
   "home_abbr": "CLT",
@@ -2746,7 +2748,7 @@
    {
     "cat": "RUSH",
     "team": "away",
-    "val": "18 CAR, 83 YDS, 1 TD",
+    "val": "24 CAR, 134 YDS, 1 TD",
     "who": "J. Gutierrez"
    },
    {
@@ -2770,7 +2772,7 @@
   "period": 3,
   "poss": "away",
   "redzone": false,
-  "spot": "NAVY 20",
+  "spot": "CLT 32",
   "state": "NC",
   "status": "In Progress",
   "venue": "Jerry Richardson Stadium"
@@ -2935,10 +2937,10 @@
   "away_rank": 99,
   "away_short": "C Michigan",
   "city": "Muncie",
-  "clock": "14:02",
+  "clock": "12:51",
   "conf_comp": true,
-  "detail": "14:02 - 3rd",
-  "down": "2nd & 13 at BALL 37",
+  "detail": "12:51 - 3rd",
+  "down": null,
   "espn_id": "401866474",
   "final": false,
   "home_abbr": "BALL",
@@ -2978,9 +2980,9 @@
   ],
   "neutral": false,
   "period": 3,
-  "poss": "home",
+  "poss": "away",
   "redzone": false,
-  "spot": "BALL 37",
+  "spot": null,
   "state": "IN",
   "status": "In Progress",
   "venue": "Scheumann Stadium"
@@ -3035,13 +3037,13 @@
  },
  "c58a68d46da0d0748169156702f9b4d5": {
   "away_abbr": "ND",
-  "away_r": "35",
+  "away_r": "42",
   "away_rank": 4,
   "away_short": "Notre Dame",
   "city": "Syracuse",
-  "clock": "0:00",
+  "clock": "14:47",
   "conf_comp": false,
-  "detail": "Halftime",
+  "detail": "14:47 - 3rd",
   "down": null,
   "espn_id": "401858314",
   "final": false,
@@ -3072,19 +3074,21 @@
   ],
   "line_away": [
    21.0,
-   14.0
+   14.0,
+   7.0
   ],
   "line_home": [
    7.0,
-   3.0
+   3.0,
+   0.0
   ],
   "neutral": false,
-  "period": 2,
+  "period": 3,
   "poss": null,
   "redzone": false,
   "spot": null,
   "state": "NY",
-  "status": "Halftime",
+  "status": "In Progress",
   "venue": "JMA Wireless Dome"
  },
  "c8b7cbe64e2914e579ab55c34db57da2": {
@@ -3093,10 +3097,10 @@
   "away_rank": 99,
   "away_short": "LSU",
   "city": "Fayetteville",
-  "clock": "5:37",
+  "clock": "3:20",
   "conf_comp": true,
-  "detail": "5:37 - 2nd",
-  "down": "3rd & 5 at ARK 30",
+  "detail": "3:20 - 2nd",
+  "down": "2nd & 5 at LSU 35",
   "espn_id": "401856758",
   "final": false,
   "home_abbr": "ARK",
@@ -3136,7 +3140,7 @@
   "period": 2,
   "poss": "home",
   "redzone": false,
-  "spot": "ARK 30",
+  "spot": "LSU 35",
   "state": "AR",
   "status": "In Progress",
   "venue": "Donald W. Reynolds Razorback Stadium"
@@ -3455,10 +3459,10 @@
   "away_rank": 99,
   "away_short": "Boston College",
   "city": "Miami Gardens",
-  "clock": "0:00",
+  "clock": "13:36",
   "conf_comp": true,
-  "detail": "Halftime",
-  "down": null,
+  "detail": "13:36 - 3rd",
+  "down": "1st & 10 at BC 46",
   "espn_id": "401858311",
   "final": false,
   "home_abbr": "MIA",
@@ -3470,14 +3474,14 @@
    {
     "cat": "PASS",
     "team": "home",
-    "val": "17/23, 266 YDS, 4 TD",
+    "val": "18/24, 272 YDS, 4 TD",
     "who": "D. Mensah"
    },
    {
     "cat": "RUSH",
-    "team": "away",
-    "val": "12 CAR, 31 YDS",
-    "who": "B. MacCormack III"
+    "team": "home",
+    "val": "8 CAR, 49 YDS",
+    "who": "M. Fletcher Jr."
    },
    {
     "cat": "REC",
@@ -3488,19 +3492,21 @@
   ],
   "line_away": [
    3.0,
+   0.0,
    0.0
   ],
   "line_home": [
    7.0,
-   21.0
+   21.0,
+   0.0
   ],
   "neutral": false,
-  "period": 2,
-  "poss": null,
+  "period": 3,
+  "poss": "home",
   "redzone": false,
-  "spot": null,
+  "spot": "BC 46",
   "state": "FL",
-  "status": "Halftime",
+  "status": "In Progress",
   "venue": "Hard Rock Stadium"
  },
  "f6a2121d820ed6135db2f9ea131c3115": {
