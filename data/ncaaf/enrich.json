@@ -5,10 +5,10 @@
   "away_rank": 5,
   "away_short": "Tennessee",
   "city": "Nashville",
-  "clock": "2:00",
+  "clock": "1:15",
   "conf_comp": true,
-  "detail": "2:00 - 2nd",
-  "down": null,
+  "detail": "1:15 - 2nd",
+  "down": "2nd & 10 at VAN 49",
   "espn_id": "401856765",
   "final": false,
   "home_abbr": "VAN",
@@ -20,7 +20,7 @@
    {
     "cat": "PASS",
     "team": "away",
-    "val": "9/13, 66 YDS, 1 TD",
+    "val": "12/17, 94 YDS, 1 TD",
     "who": "G. MacIntyre"
    },
    {
@@ -32,7 +32,7 @@
    {
     "cat": "REC",
     "team": "away",
-    "val": "4 REC, 38 YDS, 1 TD",
+    "val": "5 REC, 45 YDS, 1 TD",
     "who": "R. Jackson"
    }
   ],
@@ -48,7 +48,7 @@
   "period": 2,
   "poss": "away",
   "redzone": false,
-  "spot": null,
+  "spot": "VAN 49",
   "state": "TN",
   "status": "In Progress",
   "venue": "FirstBank Stadium"
@@ -1349,10 +1349,10 @@
   "away_rank": 99,
   "away_short": "Auburn",
   "city": "Tuscaloosa",
-  "clock": "4:27",
+  "clock": "1:07",
   "conf_comp": true,
-  "detail": "4:27 - 1st",
-  "down": "3rd & 2 at ALA 33",
+  "detail": "1:07 - 1st",
+  "down": "2nd & Goal at AUB 3",
   "espn_id": "401856757",
   "final": false,
   "home_abbr": "ALA",
@@ -1369,9 +1369,9 @@
    },
    {
     "cat": "RUSH",
-    "team": "away",
-    "val": "7 CAR, 50 YDS, 1 TD",
-    "who": "B. Brown"
+    "team": "home",
+    "val": "3 CAR, 58 YDS",
+    "who": "D. Hill"
    },
    {
     "cat": "REC",
@@ -1389,8 +1389,8 @@
   "neutral": false,
   "period": 1,
   "poss": "home",
-  "redzone": false,
-  "spot": "ALA 33",
+  "redzone": true,
+  "spot": "AUB 3",
   "state": "AL",
   "status": "In Progress",
   "venue": "Bryant-Denny Stadium"
@@ -1517,14 +1517,14 @@
   "away_rank": 24,
   "away_short": "Washington",
   "city": "Eugene",
-  "clock": "0:00",
+  "clock": "14:57",
   "conf_comp": true,
-  "detail": "End of 1st",
-  "down": "4th & 1 at WASH 8",
+  "detail": "14:57 - 2nd",
+  "down": null,
   "espn_id": "401858541",
   "final": false,
   "home_abbr": "ORE",
-  "home_r": "0",
+  "home_r": "3",
   "home_rank": 12,
   "home_short": "Oregon",
   "in_play": true,
@@ -1549,16 +1549,18 @@
    }
   ],
   "line_away": [
-   3.0
-  ],
-  "line_home": [
+   3.0,
    0.0
   ],
+  "line_home": [
+   0.0,
+   3.0
+  ],
   "neutral": false,
-  "period": 1,
-  "poss": "home",
-  "redzone": true,
-  "spot": "WASH 8",
+  "period": 2,
+  "poss": null,
+  "redzone": false,
+  "spot": null,
   "state": "OR",
   "status": "In Progress",
   "venue": "Autzen Stadium"
@@ -2077,10 +2079,10 @@
   "away_rank": 99,
   "away_short": "Purdue",
   "city": "Bloomington",
-  "clock": "3:54",
+  "clock": "2:00",
   "conf_comp": true,
-  "detail": "3:54 - 2nd",
-  "down": null,
+  "detail": "2:00 - 2nd",
+  "down": "4th & 5 at PUR 40",
   "espn_id": "401858538",
   "final": false,
   "home_abbr": "IU",
@@ -2092,13 +2094,13 @@
    {
     "cat": "PASS",
     "team": "away",
-    "val": "10/15, 83 YDS, 1 INT",
+    "val": "11/17, 85 YDS, 1 INT",
     "who": "R. Browne"
    },
    {
     "cat": "RUSH",
     "team": "away",
-    "val": "8 CAR, 26 YDS",
+    "val": "10 CAR, 37 YDS",
     "who": "F. Ijeboi"
    },
    {
@@ -2118,9 +2120,9 @@
   ],
   "neutral": false,
   "period": 2,
-  "poss": "home",
-  "redzone": true,
-  "spot": null,
+  "poss": "away",
+  "redzone": false,
+  "spot": "PUR 40",
   "state": "IN",
   "status": "In Progress",
   "venue": "Memorial Stadium (Bloomington, IN)"
@@ -2517,10 +2519,10 @@
   "away_rank": 99,
   "away_short": "Pitt",
   "city": "Berkeley",
-  "clock": "11:34",
+  "clock": "10:03",
   "conf_comp": true,
-  "detail": "11:34 - 2nd",
-  "down": "3rd & 12 at CAL 37",
+  "detail": "10:03 - 2nd",
+  "down": "1st & 10 at CAL 32",
   "espn_id": "401858315",
   "final": false,
   "home_abbr": "CAL",
@@ -2532,7 +2534,7 @@
    {
     "cat": "PASS",
     "team": "home",
-    "val": "8/9, 59 YDS",
+    "val": "9/10, 70 YDS",
     "who": "J. Sagapolutele"
    },
    {
@@ -2558,9 +2560,9 @@
   ],
   "neutral": false,
   "period": 2,
-  "poss": "away",
+  "poss": "home",
   "redzone": false,
-  "spot": "CAL 37",
+  "spot": "CAL 32",
   "state": "CA",
   "status": "In Progress",
   "venue": "California Memorial Stadium"
@@ -4183,9 +4185,9 @@
   "away_rank": 99,
   "away_short": "Boise St",
   "city": "Fort Collins",
-  "clock": "8:14",
+  "clock": "4:44",
   "conf_comp": false,
-  "detail": "8:14 - 3rd",
+  "detail": "4:44 - 3rd",
   "down": null,
   "espn_id": "401860926",
   "final": false,
@@ -4227,7 +4229,7 @@
   "neutral": false,
   "period": 3,
   "poss": "home",
-  "redzone": false,
+  "redzone": true,
   "spot": null,
   "state": "CO",
   "status": "In Progress",
