@@ -627,10 +627,10 @@
   "away_rank": 99,
   "away_short": "Baylor",
   "city": "Houston",
-  "clock": "0:31",
+  "clock": "0:16",
   "conf_comp": true,
-  "detail": "0:31 - 4th",
-  "down": "1st & 10 at BAY 41",
+  "detail": "0:16 - 4th",
+  "down": null,
   "espn_id": "401856874",
   "final": false,
   "home_abbr": "HOU",
@@ -642,7 +642,7 @@
    {
     "cat": "PASS",
     "team": "away",
-    "val": "21/38, 286 YDS, 1 INT",
+    "val": "20/39, 266 YDS, 1 INT",
     "who": "D. Lagway"
    },
    {
@@ -672,9 +672,9 @@
   ],
   "neutral": false,
   "period": 4,
-  "poss": "away",
+  "poss": "home",
   "redzone": false,
-  "spot": "BAY 41",
+  "spot": null,
   "state": "TX",
   "status": "In Progress",
   "venue": "TDECU Stadium"
@@ -1207,10 +1207,10 @@
   "away_rank": 99,
   "away_short": "Oregon St",
   "city": "Fresno",
-  "clock": "9:04",
+  "clock": "7:42",
   "conf_comp": false,
-  "detail": "9:04 - 4th",
-  "down": null,
+  "detail": "7:42 - 4th",
+  "down": "2nd & 10 at FRES 35",
   "espn_id": "401860927",
   "final": false,
   "home_abbr": "FRES",
@@ -1252,9 +1252,9 @@
   ],
   "neutral": false,
   "period": 4,
-  "poss": null,
+  "poss": "home",
   "redzone": false,
-  "spot": null,
+  "spot": "FRES 35",
   "state": "CA",
   "status": "In Progress",
   "venue": "Valley Children's Stadium"
@@ -2187,10 +2187,10 @@
   "away_rank": 99,
   "away_short": "Texas St",
   "city": "Logan",
-  "clock": "9:27",
+  "clock": "7:43",
   "conf_comp": false,
-  "detail": "9:27 - 4th",
-  "down": null,
+  "detail": "7:43 - 4th",
+  "down": "1st & 10 at USU 33",
   "espn_id": "401860928",
   "final": false,
   "home_abbr": "USU",
@@ -2232,9 +2232,9 @@
   ],
   "neutral": false,
   "period": 4,
-  "poss": null,
+  "poss": "home",
   "redzone": false,
-  "spot": null,
+  "spot": "USU 33",
   "state": "UT",
   "status": "In Progress",
   "venue": "Maverik Stadium"
@@ -3423,10 +3423,10 @@
   "away_rank": 99,
   "away_short": "Sacramento St",
   "city": "Honolulu",
-  "clock": "0:00",
+  "clock": "11:58",
   "conf_comp": false,
-  "detail": "Halftime",
-  "down": null,
+  "detail": "11:58 - 3rd",
+  "down": "3rd & 4 at SAC 42",
   "espn_id": "401864547",
   "final": false,
   "home_abbr": "HAW",
@@ -3456,19 +3456,21 @@
   ],
   "line_away": [
    7.0,
-   3.0
+   3.0,
+   0.0
   ],
   "line_home": [
    0.0,
-   10.0
+   10.0,
+   0.0
   ],
   "neutral": false,
-  "period": 2,
-  "poss": null,
+  "period": 3,
+  "poss": "away",
   "redzone": false,
-  "spot": null,
+  "spot": "SAC 42",
   "state": "HI",
-  "status": "Halftime",
+  "status": "In Progress",
   "venue": "Clarence T.C. Ching Athletics Complex"
  },
  "c074c1d28d172e0eb521dbb9d530462f": {
@@ -4232,26 +4234,7 @@
   "home_rank": 16,
   "home_short": "Arizona",
   "in_play": false,
-  "leaders": [
-   {
-    "cat": "PASS",
-    "team": "away",
-    "val": "30/53, 369 YDS, 2 TD",
-    "who": "J. Fette"
-   },
-   {
-    "cat": "RUSH",
-    "team": "away",
-    "val": "15 CAR, 53 YDS, 1 TD",
-    "who": "C. Mack"
-   },
-   {
-    "cat": "REC",
-    "team": "away",
-    "val": "12 REC, 173 YDS, 2 TD",
-    "who": "R. Harris"
-   }
-  ],
+  "leaders": [],
   "line_away": [
    7.0,
    0.0,
