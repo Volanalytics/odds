@@ -5,10 +5,10 @@
   "away_rank": 5,
   "away_short": "Tennessee",
   "city": "Nashville",
-  "clock": "9:14",
+  "clock": "9:08",
   "conf_comp": true,
-  "detail": "9:14 - 4th",
-  "down": null,
+  "detail": "9:08 - 4th",
+  "down": "2nd & 6 at TENN 29",
   "espn_id": "401856765",
   "final": false,
   "home_abbr": "VAN",
@@ -26,7 +26,7 @@
    {
     "cat": "RUSH",
     "team": "away",
-    "val": "24 CAR, 113 YDS",
+    "val": "25 CAR, 117 YDS",
     "who": "J. Gordon"
    },
    {
@@ -50,9 +50,9 @@
   ],
   "neutral": false,
   "period": 4,
-  "poss": null,
-  "redzone": true,
-  "spot": null,
+  "poss": "away",
+  "redzone": false,
+  "spot": "TENN 29",
   "state": "TN",
   "status": "In Progress",
   "venue": "FirstBank Stadium"
@@ -565,9 +565,9 @@
   "away_rank": 99,
   "away_short": "Kansas",
   "city": "Stillwater",
-  "clock": "0:22",
+  "clock": "0:00",
   "conf_comp": true,
-  "detail": "0:22 - 4th",
+  "detail": "End of 4th",
   "down": null,
   "espn_id": "401856877",
   "final": false,
@@ -586,7 +586,7 @@
    {
     "cat": "RUSH",
     "team": "away",
-    "val": "32 CAR, 168 YDS, 2 TD",
+    "val": "34 CAR, 171 YDS, 2 TD",
     "who": "Y. Willis"
    },
    {
@@ -623,10 +623,10 @@
   "away_rank": 99,
   "away_short": "Baylor",
   "city": "Houston",
-  "clock": "5:18",
+  "clock": "2:36",
   "conf_comp": true,
-  "detail": "5:18 - 1st",
-  "down": "1st & 10 at HOU 5",
+  "detail": "2:36 - 1st",
+  "down": "2nd & 1 at BAY 2",
   "espn_id": "401856874",
   "final": false,
   "home_abbr": "HOU",
@@ -644,8 +644,8 @@
    {
     "cat": "RUSH",
     "team": "home",
-    "val": "5 CAR, 44 YDS, 1 TD",
-    "who": "M. Hughes"
+    "val": "4 CAR, 67 YDS",
+    "who": "K. Henderson"
    },
    {
     "cat": "REC",
@@ -663,8 +663,8 @@
   "neutral": false,
   "period": 1,
   "poss": "home",
-  "redzone": false,
-  "spot": "HOU 5",
+  "redzone": true,
+  "spot": "BAY 2",
   "state": "TX",
   "status": "In Progress",
   "venue": "TDECU Stadium"
@@ -1361,10 +1361,10 @@
   "away_rank": 99,
   "away_short": "Auburn",
   "city": "Tuscaloosa",
-  "clock": "9:43",
+  "clock": "9:15",
   "conf_comp": true,
-  "detail": "9:43 - 3rd",
-  "down": null,
+  "detail": "9:15 - 3rd",
+  "down": "3rd & 3 at AUB 32",
   "espn_id": "401856757",
   "final": false,
   "home_abbr": "ALA",
@@ -1404,9 +1404,9 @@
   ],
   "neutral": false,
   "period": 3,
-  "poss": null,
+  "poss": "away",
   "redzone": false,
-  "spot": null,
+  "spot": "AUB 32",
   "state": "AL",
   "status": "In Progress",
   "venue": "Bryant-Denny Stadium"
@@ -1533,10 +1533,10 @@
   "away_rank": 24,
   "away_short": "Washington",
   "city": "Eugene",
-  "clock": "5:50",
+  "clock": "4:30",
   "conf_comp": true,
-  "detail": "5:50 - 3rd",
-  "down": null,
+  "detail": "4:30 - 3rd",
+  "down": "1st & 10 at WASH 20",
   "espn_id": "401858541",
   "final": false,
   "home_abbr": "ORE",
@@ -1576,9 +1576,9 @@
   ],
   "neutral": false,
   "period": 3,
-  "poss": null,
+  "poss": "away",
   "redzone": false,
-  "spot": null,
+  "spot": "WASH 20",
   "state": "OR",
   "status": "In Progress",
   "venue": "Autzen Stadium"
@@ -1705,17 +1705,17 @@
   "away_rank": 99,
   "away_short": "San Diego St",
   "city": "Pullman",
-  "clock": "0:32",
+  "clock": "0:00",
   "conf_comp": false,
-  "detail": "0:32 - 4th",
-  "down": "3rd & 14 at SDSU 34",
+  "detail": "Final",
+  "down": null,
   "espn_id": "401860929",
-  "final": false,
+  "final": true,
   "home_abbr": "WSU",
   "home_r": "20",
   "home_rank": 99,
   "home_short": "Washington St",
-  "in_play": true,
+  "in_play": false,
   "leaders": [
    {
     "cat": "PASS",
@@ -1750,11 +1750,11 @@
   ],
   "neutral": false,
   "period": 4,
-  "poss": "home",
+  "poss": null,
   "redzone": false,
-  "spot": "SDSU 34",
+  "spot": null,
   "state": "WA",
-  "status": "In Progress",
+  "status": "Final",
   "venue": "Martin Stadium"
  },
  "7343d0c535f8836e761813fdfa88c9f1": {
@@ -2097,14 +2097,14 @@
  },
  "7f3768e75aa0ea31e6a30cff6cf631be": {
   "away_abbr": "PUR",
-  "away_r": "0",
+  "away_r": "7",
   "away_rank": 99,
   "away_short": "Purdue",
   "city": "Bloomington",
-  "clock": "7:22",
+  "clock": "5:32",
   "conf_comp": true,
-  "detail": "7:22 - 4th",
-  "down": "2nd & 9 at IU 17",
+  "detail": "5:32 - 4th",
+  "down": null,
   "espn_id": "401858538",
   "final": false,
   "home_abbr": "IU",
@@ -2116,19 +2116,19 @@
    {
     "cat": "PASS",
     "team": "home",
-    "val": "17/21, 286 YDS, 3 TD",
+    "val": "17/21, 283 YDS, 3 TD",
     "who": "J. Hoover"
    },
    {
     "cat": "RUSH",
     "team": "away",
-    "val": "15 CAR, 48 YDS",
+    "val": "16 CAR, 47 YDS",
     "who": "F. Ijeboi"
    },
    {
     "cat": "REC",
     "team": "home",
-    "val": "5 REC, 131 YDS, 2 TD",
+    "val": "5 REC, 128 YDS, 2 TD",
     "who": "C. Becker"
    }
   ],
@@ -2136,7 +2136,7 @@
    0.0,
    0.0,
    0.0,
-   0.0
+   7.0
   ],
   "line_home": [
    0.0,
@@ -2146,9 +2146,9 @@
   ],
   "neutral": false,
   "period": 4,
-  "poss": "away",
-  "redzone": true,
-  "spot": "IU 17",
+  "poss": null,
+  "redzone": false,
+  "spot": null,
   "state": "IN",
   "status": "In Progress",
   "venue": "Memorial Stadium (Bloomington, IN)"
@@ -2159,10 +2159,10 @@
   "away_rank": 99,
   "away_short": "Texas St",
   "city": "Logan",
-  "clock": "6:52",
+  "clock": "5:38",
   "conf_comp": false,
-  "detail": "6:52 - 1st",
-  "down": "1st & 10 at USU 25",
+  "detail": "5:38 - 1st",
+  "down": "1st & 10 at TXST 43",
   "espn_id": "401860928",
   "final": false,
   "home_abbr": "USU",
@@ -2198,9 +2198,9 @@
   ],
   "neutral": false,
   "period": 1,
-  "poss": null,
+  "poss": "away",
   "redzone": false,
-  "spot": "USU 25",
+  "spot": "TXST 43",
   "state": "UT",
   "status": "In Progress",
   "venue": "Maverik Stadium"
@@ -2381,14 +2381,14 @@
  },
  "a2ecd43208cb856c8d882906463fdbec": {
   "away_abbr": "NEV",
-  "away_r": "0",
+  "away_r": "7",
   "away_rank": 99,
   "away_short": "Nevada",
   "city": "Las Vegas",
-  "clock": "6:48",
+  "clock": "5:14",
   "conf_comp": true,
-  "detail": "6:48 - 2nd",
-  "down": "3rd & 11 at UNLV 29",
+  "detail": "5:14 - 2nd",
+  "down": null,
   "espn_id": "401864548",
   "final": false,
   "home_abbr": "UNLV",
@@ -2400,7 +2400,7 @@
    {
     "cat": "PASS",
     "team": "away",
-    "val": "8/9, 57 YDS",
+    "val": "9/11, 82 YDS, 1 TD",
     "who": "A. Bianco"
    },
    {
@@ -2412,13 +2412,13 @@
    {
     "cat": "REC",
     "team": "away",
-    "val": "4 REC, 38 YDS",
+    "val": "5 REC, 50 YDS, 1 TD",
     "who": "H. Turner"
    }
   ],
   "line_away": [
    0.0,
-   0.0
+   7.0
   ],
   "line_home": [
    3.0,
@@ -2426,9 +2426,9 @@
   ],
   "neutral": false,
   "period": 2,
-  "poss": "away",
+  "poss": null,
   "redzone": false,
-  "spot": "UNLV 29",
+  "spot": null,
   "state": "NV",
   "status": "In Progress",
   "venue": "Allegiant Stadium"
@@ -2555,10 +2555,10 @@
   "away_rank": 99,
   "away_short": "Pitt",
   "city": "Berkeley",
-  "clock": "3:10",
+  "clock": "0:00",
   "conf_comp": true,
-  "detail": "3:10 - 3rd",
-  "down": "1st & 10 at PITT 15",
+  "detail": "End of 3rd",
+  "down": "1st & 10 at CAL 18",
   "espn_id": "401858315",
   "final": false,
   "home_abbr": "CAL",
@@ -2576,8 +2576,8 @@
    {
     "cat": "RUSH",
     "team": "away",
-    "val": "14 CAR, 73 YDS",
-    "who": "J. Turner"
+    "val": "7 CAR, 82 YDS",
+    "who": "C. Dailey"
    },
    {
     "cat": "REC",
@@ -2599,8 +2599,8 @@
   "neutral": false,
   "period": 3,
   "poss": "away",
-  "redzone": false,
-  "spot": "PITT 15",
+  "redzone": true,
+  "spot": "CAL 18",
   "state": "CA",
   "status": "In Progress",
   "venue": "California Memorial Stadium"
@@ -4130,11 +4130,11 @@
   "clock": "12:11",
   "conf_comp": true,
   "detail": "12:11 - 2nd",
-  "down": "2nd & 10 at ASU 49",
+  "down": null,
   "espn_id": "401856873",
   "final": false,
   "home_abbr": "ARIZ",
-  "home_r": "14",
+  "home_r": "21",
   "home_rank": 16,
   "home_short": "Arizona",
   "in_play": true,
@@ -4164,13 +4164,13 @@
   ],
   "line_home": [
    14.0,
-   0.0
+   7.0
   ],
   "neutral": false,
   "period": 2,
-  "poss": "away",
+  "poss": null,
   "redzone": false,
-  "spot": "ASU 49",
+  "spot": null,
   "state": "AZ",
   "status": "In Progress",
   "venue": "Casino Del Sol Stadium"
