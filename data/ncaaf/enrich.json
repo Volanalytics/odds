@@ -49,7 +49,7 @@
  },
  "0ebe196ce469f86aba61ded8de5fe9a8": {
   "away_abbr": "MSU",
-  "away_r": "17",
+  "away_r": "18",
   "away_rank": 99,
   "away_short": "Michigan St",
   "city": "Piscataway",
@@ -88,7 +88,7 @@
    3.0,
    0.0,
    8.0,
-   6.0
+   7.0
   ],
   "line_home": [
    7.0,
@@ -99,7 +99,7 @@
   "neutral": false,
   "period": 4,
   "poss": null,
-  "redzone": true,
+  "redzone": false,
   "spot": null,
   "state": "NJ",
   "status": "In Progress",
@@ -507,10 +507,10 @@
   "away_rank": 99,
   "away_short": "Kansas",
   "city": "Stillwater",
-  "clock": "2:08",
+  "clock": "1:10",
   "conf_comp": true,
-  "detail": "2:08 - 1st",
-  "down": "1st & 10 at OKST 28",
+  "detail": "1:10 - 1st",
+  "down": "2nd & 13 at OKST 31",
   "espn_id": "401856877",
   "final": false,
   "home_abbr": "OKST",
@@ -528,7 +528,7 @@
    {
     "cat": "RUSH",
     "team": "away",
-    "val": "9 CAR, 58 YDS, 1 TD",
+    "val": "10 CAR, 53 YDS, 1 TD",
     "who": "Y. Willis"
    },
    {
@@ -548,7 +548,7 @@
   "period": 1,
   "poss": "away",
   "redzone": false,
-  "spot": "OKST 28",
+  "spot": "OKST 31",
   "state": "OK",
   "status": "In Progress",
   "venue": "Boone Pickens Stadium"
@@ -1617,14 +1617,14 @@
  },
  "6f8b860fa7f8ce3ef4dd841450840e5f": {
   "away_abbr": "SDSU",
-  "away_r": "0",
+  "away_r": "7",
   "away_rank": 99,
   "away_short": "San Diego St",
   "city": "Pullman",
-  "clock": "10:52",
+  "clock": "10:38",
   "conf_comp": false,
-  "detail": "10:52 - 1st",
-  "down": "3rd & 9 at SDSU 34",
+  "detail": "10:38 - 1st",
+  "down": null,
   "espn_id": "401860929",
   "final": false,
   "home_abbr": "WSU",
@@ -1635,28 +1635,34 @@
   "leaders": [
    {
     "cat": "PASS",
-    "team": "home",
-    "val": "1, 0 YDS",
-    "who": "O. Eshelman"
+    "team": "away",
+    "val": "1/2, 66 YDS, 1 TD",
+    "who": "S. Saunders"
    },
    {
     "cat": "RUSH",
     "team": "away",
     "val": "2 CAR, 6 YDS",
     "who": "L. Sutton"
+   },
+   {
+    "cat": "REC",
+    "team": "away",
+    "val": "1 REC, 66 YDS, 1 TD",
+    "who": "J. Kinnard"
    }
   ],
   "line_away": [
-   0.0
+   7.0
   ],
   "line_home": [
    0.0
   ],
   "neutral": false,
   "period": 1,
-  "poss": "away",
+  "poss": null,
   "redzone": false,
-  "spot": "SDSU 34",
+  "spot": null,
   "state": "WA",
   "status": "In Progress",
   "venue": "Martin Stadium"
@@ -1947,10 +1953,10 @@
   "away_rank": 99,
   "away_short": "UAB",
   "city": "Denton",
-  "clock": "4:05",
+  "clock": "3:01",
   "conf_comp": true,
-  "detail": "4:05 - 4th",
-  "down": "1st & 55 at UAB 0",
+  "detail": "3:01 - 4th",
+  "down": "2nd & 8 at UAB 41",
   "espn_id": "401862843",
   "final": false,
   "home_abbr": "UNT",
@@ -1961,9 +1967,9 @@
   "leaders": [
    {
     "cat": "PASS",
-    "team": "home",
-    "val": "9/10, 122 YDS, 1 TD",
-    "who": "J. Tyre"
+    "team": "away",
+    "val": "12/23, 132 YDS, 1 TD",
+    "who": "R. Burton"
    },
    {
     "cat": "RUSH",
@@ -1992,9 +1998,9 @@
   ],
   "neutral": false,
   "period": 4,
-  "poss": "home",
-  "redzone": true,
-  "spot": "UAB 0",
+  "poss": "away",
+  "redzone": false,
+  "spot": "UAB 41",
   "state": "TX",
   "status": "In Progress",
   "venue": "DATCU Stadium"
@@ -2383,15 +2389,15 @@
   "city": "College Park",
   "clock": "0:00",
   "conf_comp": true,
-  "detail": "End of 4th",
+  "detail": "Final",
   "down": null,
   "espn_id": "401858539",
-  "final": false,
+  "final": true,
   "home_abbr": "MD",
   "home_r": "26",
   "home_rank": 99,
   "home_short": "Maryland",
-  "in_play": true,
+  "in_play": false,
   "leaders": [
    {
     "cat": "PASS",
@@ -2426,11 +2432,11 @@
   ],
   "neutral": false,
   "period": 4,
-  "poss": "away",
+  "poss": null,
   "redzone": false,
   "spot": null,
   "state": "MD",
-  "status": "In Progress",
+  "status": "Final",
   "venue": "SECU Stadium"
  },
  "a61934112cd5b5c35c2887f1365af5ec": {
@@ -3549,10 +3555,10 @@
   "away_rank": 99,
   "away_short": "SMU",
   "city": "Stanford",
-  "clock": "0:49",
+  "clock": "0:43",
   "conf_comp": true,
-  "detail": "0:49 - 4th",
-  "down": null,
+  "detail": "0:43 - 4th",
+  "down": "1st & 10 at SMU 46",
   "espn_id": "401858316",
   "final": false,
   "home_abbr": "STAN",
@@ -3594,9 +3600,9 @@
   ],
   "neutral": false,
   "period": 4,
-  "poss": "away",
+  "poss": "home",
   "redzone": false,
-  "spot": null,
+  "spot": "SMU 46",
   "state": "CA",
   "status": "In Progress",
   "venue": "Stanford Stadium"
@@ -3945,10 +3951,10 @@
   "away_rank": 17,
   "away_short": "Oklahoma",
   "city": "Columbia",
-  "clock": "11:05",
+  "clock": "10:57",
   "conf_comp": true,
-  "detail": "11:05 - 4th",
-  "down": "3rd & 2 at OU 46",
+  "detail": "10:57 - 4th",
+  "down": "1st & 10 at MIZ 14",
   "espn_id": "401856763",
   "final": false,
   "home_abbr": "MIZ",
@@ -3990,9 +3996,9 @@
   ],
   "neutral": false,
   "period": 4,
-  "poss": "away",
+  "poss": "home",
   "redzone": false,
-  "spot": "OU 46",
+  "spot": "MIZ 14",
   "state": "MO",
   "status": "In Progress",
   "venue": "Memorial Stadium"
