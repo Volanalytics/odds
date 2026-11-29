@@ -627,10 +627,10 @@
   "away_rank": 99,
   "away_short": "Baylor",
   "city": "Houston",
-  "clock": "15:00",
+  "clock": "10:40",
   "conf_comp": true,
-  "detail": "15:00 - 3rd",
-  "down": "1st & 10 at HOU 25",
+  "detail": "10:40 - 3rd",
+  "down": "1st & 10 at BAY 13",
   "espn_id": "401856874",
   "final": false,
   "home_abbr": "HOU",
@@ -670,9 +670,9 @@
   ],
   "neutral": false,
   "period": 3,
-  "poss": null,
-  "redzone": false,
-  "spot": "HOU 25",
+  "poss": "home",
+  "redzone": true,
+  "spot": "BAY 13",
   "state": "TX",
   "status": "In Progress",
   "venue": "TDECU Stadium"
@@ -1205,10 +1205,10 @@
   "away_rank": 99,
   "away_short": "Oregon St",
   "city": "Fresno",
-  "clock": "2:00",
+  "clock": "1:36",
   "conf_comp": false,
-  "detail": "2:00 - 2nd",
-  "down": null,
+  "detail": "1:36 - 2nd",
+  "down": "1st & 10 at FRES 14",
   "espn_id": "401860927",
   "final": false,
   "home_abbr": "FRES",
@@ -1219,9 +1219,9 @@
   "leaders": [
    {
     "cat": "PASS",
-    "team": "home",
-    "val": "6/10, 95 YDS, 1 TD",
-    "who": "J. Mandal"
+    "team": "away",
+    "val": "11/13, 96 YDS, 1 TD",
+    "who": "M. Murphy"
    },
    {
     "cat": "RUSH",
@@ -1246,9 +1246,9 @@
   ],
   "neutral": false,
   "period": 2,
-  "poss": "away",
+  "poss": "home",
   "redzone": false,
-  "spot": null,
+  "spot": "FRES 14",
   "state": "CA",
   "status": "In Progress",
   "venue": "Valley Children's Stadium"
@@ -1551,15 +1551,15 @@
   "city": "Eugene",
   "clock": "0:00",
   "conf_comp": true,
-  "detail": "2OT",
+  "detail": "Final/2OT",
   "down": null,
   "espn_id": "401858541",
-  "final": false,
+  "final": true,
   "home_abbr": "ORE",
   "home_r": "27",
   "home_rank": 12,
   "home_short": "Oregon",
-  "in_play": true,
+  "in_play": false,
   "leaders": [
    {
     "cat": "PASS",
@@ -1570,7 +1570,7 @@
    {
     "cat": "RUSH",
     "team": "home",
-    "val": "20 CAR, 97 YDS, 1 TD",
+    "val": "21 CAR, 100 YDS, 1 TD",
     "who": "B. Smith"
    },
    {
@@ -1599,10 +1599,10 @@
   "neutral": false,
   "period": 6,
   "poss": null,
-  "redzone": true,
+  "redzone": false,
   "spot": null,
   "state": "OR",
-  "status": "In Progress",
+  "status": "Final",
   "venue": "Autzen Stadium"
  },
  "6530923d9380b559b3c0b49b4f770e5f": {
@@ -2409,9 +2409,9 @@
   "away_rank": 99,
   "away_short": "Nevada",
   "city": "Las Vegas",
-  "clock": "14:15",
+  "clock": "11:11",
   "conf_comp": true,
-  "detail": "14:15 - 4th",
+  "detail": "11:11 - 4th",
   "down": null,
   "espn_id": "401864548",
   "final": false,
@@ -2454,8 +2454,8 @@
   ],
   "neutral": false,
   "period": 4,
-  "poss": null,
-  "redzone": false,
+  "poss": "away",
+  "redzone": true,
   "spot": null,
   "state": "NV",
   "status": "In Progress",
@@ -3365,10 +3365,10 @@
   "away_rank": 99,
   "away_short": "Sacramento St",
   "city": "Honolulu",
-  "clock": "8:26",
+  "clock": "4:43",
   "conf_comp": false,
-  "detail": "8:26 - 1st",
-  "down": "1st & 10 at HAW 20",
+  "detail": "4:43 - 1st",
+  "down": "2nd & 10 at HAW 44",
   "espn_id": "401864547",
   "final": false,
   "home_abbr": "HAW",
@@ -3379,9 +3379,9 @@
   "leaders": [
    {
     "cat": "PASS",
-    "team": "away",
-    "val": "2/5, 37 YDS",
-    "who": "B. Salazar Jr."
+    "team": "home",
+    "val": "7/9, 52 YDS",
+    "who": "B. Jurgensen"
    },
    {
     "cat": "RUSH",
@@ -3404,9 +3404,9 @@
   ],
   "neutral": false,
   "period": 1,
-  "poss": null,
+  "poss": "home",
   "redzone": false,
-  "spot": "HAW 20",
+  "spot": "HAW 44",
   "state": "HI",
   "status": "In Progress",
   "venue": "Clarence T.C. Ching Athletics Complex"
@@ -4161,10 +4161,10 @@
   "away_rank": 99,
   "away_short": "Arizona St",
   "city": "Tucson",
-  "clock": "12:17",
+  "clock": "9:11",
   "conf_comp": true,
-  "detail": "12:17 - 3rd",
-  "down": "1st & 10 at ARIZ 49",
+  "detail": "9:11 - 3rd",
+  "down": "4th & 6 at ARIZ 31",
   "espn_id": "401856873",
   "final": false,
   "home_abbr": "ARIZ",
@@ -4176,19 +4176,19 @@
    {
     "cat": "PASS",
     "team": "away",
-    "val": "18/34, 244 YDS, 1 TD",
+    "val": "20/37, 252 YDS, 1 TD",
     "who": "J. Fette"
    },
    {
     "cat": "RUSH",
     "team": "away",
-    "val": "7 CAR, 22 YDS",
-    "who": "C. Mack"
+    "val": "10 CAR, 25 YDS",
+    "who": "J. Fette"
    },
    {
     "cat": "REC",
     "team": "away",
-    "val": "6 REC, 133 YDS, 1 TD",
+    "val": "8 REC, 146 YDS, 1 TD",
     "who": "R. Harris"
    }
   ],
@@ -4206,7 +4206,7 @@
   "period": 3,
   "poss": "away",
   "redzone": false,
-  "spot": "ARIZ 49",
+  "spot": "ARIZ 31",
   "state": "AZ",
   "status": "In Progress",
   "venue": "Casino Del Sol Stadium"
