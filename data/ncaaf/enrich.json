@@ -627,10 +627,10 @@
   "away_rank": 99,
   "away_short": "Baylor",
   "city": "Houston",
-  "clock": "8:52",
+  "clock": "5:45",
   "conf_comp": true,
-  "detail": "8:52 - 3rd",
-  "down": null,
+  "detail": "5:45 - 3rd",
+  "down": "4th & 4 at HOU 21",
   "espn_id": "401856874",
   "final": false,
   "home_abbr": "HOU",
@@ -642,20 +642,20 @@
    {
     "cat": "PASS",
     "team": "away",
-    "val": "9/15, 130 YDS",
+    "val": "11/18, 166 YDS",
     "who": "D. Lagway"
    },
    {
     "cat": "RUSH",
     "team": "away",
-    "val": "6 CAR, 108 YDS, 2 TD",
+    "val": "8 CAR, 120 YDS, 2 TD",
     "who": "C. Knighten"
    },
    {
     "cat": "REC",
     "team": "away",
-    "val": "1 REC, 49 YDS",
-    "who": "J. McGowan"
+    "val": "7 REC, 78 YDS",
+    "who": "G. Freeman"
    }
   ],
   "line_away": [
@@ -670,9 +670,9 @@
   ],
   "neutral": false,
   "period": 3,
-  "poss": null,
+  "poss": "away",
   "redzone": false,
-  "spot": null,
+  "spot": "HOU 21",
   "state": "TX",
   "status": "In Progress",
   "venue": "TDECU Stadium"
@@ -1201,14 +1201,14 @@
  },
  "59c0c40d83de9865c9f8da6344349353": {
   "away_abbr": "ORST",
-  "away_r": "14",
+  "away_r": "21",
   "away_rank": 99,
   "away_short": "Oregon St",
   "city": "Fresno",
-  "clock": "0:21",
+  "clock": "0:06",
   "conf_comp": false,
-  "detail": "0:21 - 2nd",
-  "down": "2nd & 10 at FRES 49",
+  "detail": "0:06 - 2nd",
+  "down": null,
   "espn_id": "401860927",
   "final": false,
   "home_abbr": "FRES",
@@ -1220,7 +1220,7 @@
    {
     "cat": "PASS",
     "team": "away",
-    "val": "13/16, 120 YDS, 1 TD",
+    "val": "14/17, 158 YDS, 2 TD",
     "who": "M. Murphy"
    },
    {
@@ -1231,14 +1231,14 @@
    },
    {
     "cat": "REC",
-    "team": "home",
-    "val": "3 REC, 64 YDS, 1 TD",
-    "who": "J. Appleget"
+    "team": "away",
+    "val": "7 REC, 68 YDS, 1 TD",
+    "who": "J. Legree"
    }
   ],
   "line_away": [
    7.0,
-   7.0
+   14.0
   ],
   "line_home": [
    7.0,
@@ -1246,9 +1246,9 @@
   ],
   "neutral": false,
   "period": 2,
-  "poss": "away",
+  "poss": null,
   "redzone": false,
-  "spot": "FRES 49",
+  "spot": null,
   "state": "CA",
   "status": "In Progress",
   "venue": "Valley Children's Stadium"
@@ -2409,14 +2409,14 @@
   "away_rank": 99,
   "away_short": "Nevada",
   "city": "Las Vegas",
-  "clock": "10:20",
+  "clock": "10:12",
   "conf_comp": true,
-  "detail": "10:20 - 4th",
+  "detail": "10:12 - 4th",
   "down": null,
   "espn_id": "401864548",
   "final": false,
   "home_abbr": "UNLV",
-  "home_r": "33",
+  "home_r": "34",
   "home_rank": 99,
   "home_short": "UNLV",
   "in_play": true,
@@ -2424,7 +2424,7 @@
    {
     "cat": "PASS",
     "team": "home",
-    "val": "14/21, 230 YDS, 3 TD",
+    "val": "14/21, 229 YDS, 2 TD",
     "who": "J. Arnold"
    },
    {
@@ -2436,7 +2436,7 @@
    {
     "cat": "REC",
     "team": "home",
-    "val": "5 REC, 124 YDS, 2 TD",
+    "val": "5 REC, 123 YDS, 1 TD",
     "who": "T. Lyons"
    }
   ],
@@ -2450,12 +2450,12 @@
    3.0,
    14.0,
    3.0,
-   13.0
+   14.0
   ],
   "neutral": false,
   "period": 4,
   "poss": null,
-  "redzone": true,
+  "redzone": false,
   "spot": null,
   "state": "NV",
   "status": "In Progress",
@@ -3365,10 +3365,10 @@
   "away_rank": 99,
   "away_short": "Sacramento St",
   "city": "Honolulu",
-  "clock": "1:12",
+  "clock": "14:53",
   "conf_comp": false,
-  "detail": "1:12 - 1st",
-  "down": "3rd & 2 at SAC 23",
+  "detail": "14:53 - 2nd",
+  "down": "3rd & 1 at SAC 5",
   "espn_id": "401864547",
   "final": false,
   "home_abbr": "HAW",
@@ -3380,7 +3380,7 @@
    {
     "cat": "PASS",
     "team": "home",
-    "val": "9/11, 66 YDS",
+    "val": "11/13, 85 YDS",
     "who": "B. Jurgensen"
    },
    {
@@ -3397,16 +3397,18 @@
    }
   ],
   "line_away": [
-   7.0
+   7.0,
+   0.0
   ],
   "line_home": [
+   0.0,
    0.0
   ],
   "neutral": false,
-  "period": 1,
+  "period": 2,
   "poss": "home",
-  "redzone": false,
-  "spot": "SAC 23",
+  "redzone": true,
+  "spot": "SAC 5",
   "state": "HI",
   "status": "In Progress",
   "venue": "Clarence T.C. Ching Athletics Complex"
@@ -4157,7 +4159,7 @@
  },
  "f825e4c4d512e1c0a6db6ac7d8bc0326": {
   "away_abbr": "ASU",
-  "away_r": "13",
+  "away_r": "14",
   "away_rank": 99,
   "away_short": "Arizona St",
   "city": "Tucson",
@@ -4195,7 +4197,7 @@
   "line_away": [
    7.0,
    0.0,
-   6.0
+   7.0
   ],
   "line_home": [
    14.0,
@@ -4205,7 +4207,7 @@
   "neutral": false,
   "period": 3,
   "poss": null,
-  "redzone": true,
+  "redzone": false,
   "spot": null,
   "state": "AZ",
   "status": "In Progress",
