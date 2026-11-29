@@ -1207,10 +1207,10 @@
   "away_rank": 99,
   "away_short": "Oregon St",
   "city": "Fresno",
-  "clock": "5:55",
+  "clock": "4:55",
   "conf_comp": false,
-  "detail": "5:55 - 4th",
-  "down": null,
+  "detail": "4:55 - 4th",
+  "down": "3rd & 5 at FRES 40",
   "espn_id": "401860927",
   "final": false,
   "home_abbr": "FRES",
@@ -1253,8 +1253,8 @@
   "neutral": false,
   "period": 4,
   "poss": "home",
-  "redzone": true,
-  "spot": null,
+  "redzone": false,
+  "spot": "FRES 40",
   "state": "CA",
   "status": "In Progress",
   "venue": "Valley Children's Stadium"
@@ -2183,14 +2183,14 @@
  },
  "8e7c8bc1e0c6b7514f811010faaec76d": {
   "away_abbr": "TXST",
-  "away_r": "24",
+  "away_r": "30",
   "away_rank": 99,
   "away_short": "Texas St",
   "city": "Logan",
-  "clock": "1:59",
+  "clock": "1:40",
   "conf_comp": false,
-  "detail": "1:59 - 4th",
-  "down": "1st & 10 at USU 24",
+  "detail": "1:40 - 4th",
+  "down": null,
   "espn_id": "401860928",
   "final": false,
   "home_abbr": "USU",
@@ -2201,9 +2201,9 @@
   "leaders": [
    {
     "cat": "PASS",
-    "team": "home",
-    "val": "18/31, 326 YDS, 1 TD",
-    "who": "M. Hillstead"
+    "team": "away",
+    "val": "24/39, 332 YDS, 3 TD, 1 INT",
+    "who": "B. Jackson"
    },
    {
     "cat": "RUSH",
@@ -2222,7 +2222,7 @@
    3.0,
    7.0,
    7.0,
-   7.0
+   13.0
   ],
   "line_home": [
    3.0,
@@ -2232,9 +2232,9 @@
   ],
   "neutral": false,
   "period": 4,
-  "poss": "away",
-  "redzone": false,
-  "spot": "USU 24",
+  "poss": null,
+  "redzone": true,
+  "spot": null,
   "state": "UT",
   "status": "In Progress",
   "venue": "Maverik Stadium"
@@ -3423,10 +3423,10 @@
   "away_rank": 99,
   "away_short": "Sacramento St",
   "city": "Honolulu",
-  "clock": "7:06",
+  "clock": "3:46",
   "conf_comp": false,
-  "detail": "7:06 - 3rd",
-  "down": "1st & 10 at HAW 24",
+  "detail": "3:46 - 3rd",
+  "down": "3rd & 20 at HAW 22",
   "espn_id": "401864547",
   "final": false,
   "home_abbr": "HAW",
@@ -3444,7 +3444,7 @@
    {
     "cat": "RUSH",
     "team": "away",
-    "val": "8 CAR, 38 YDS, 1 TD",
+    "val": "10 CAR, 42 YDS, 1 TD",
     "who": "I. Ene"
    },
    {
@@ -3468,7 +3468,7 @@
   "period": 3,
   "poss": "away",
   "redzone": false,
-  "spot": "HAW 24",
+  "spot": "HAW 22",
   "state": "HI",
   "status": "In Progress",
   "venue": "Clarence T.C. Ching Athletics Complex"
