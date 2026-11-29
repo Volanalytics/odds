@@ -623,14 +623,14 @@
  },
  "3ed1c65f3b2b8392d0ca7c806c559898": {
   "away_abbr": "BAY",
-  "away_r": "16",
+  "away_r": "19",
   "away_rank": 99,
   "away_short": "Baylor",
   "city": "Houston",
-  "clock": "6:23",
+  "clock": "4:59",
   "conf_comp": true,
-  "detail": "6:23 - 4th",
-  "down": "2nd & 5 at HOU 9",
+  "detail": "4:59 - 4th",
+  "down": null,
   "espn_id": "401856874",
   "final": false,
   "home_abbr": "HOU",
@@ -642,7 +642,7 @@
    {
     "cat": "PASS",
     "team": "away",
-    "val": "17/33, 219 YDS",
+    "val": "18/33, 216 YDS",
     "who": "D. Lagway"
    },
    {
@@ -662,7 +662,7 @@
    0.0,
    13.0,
    3.0,
-   0.0
+   3.0
   ],
   "line_home": [
    14.0,
@@ -672,9 +672,9 @@
   ],
   "neutral": false,
   "period": 4,
-  "poss": "away",
-  "redzone": true,
-  "spot": "HOU 9",
+  "poss": null,
+  "redzone": false,
+  "spot": null,
   "state": "TX",
   "status": "In Progress",
   "venue": "TDECU Stadium"
@@ -1207,10 +1207,10 @@
   "away_rank": 99,
   "away_short": "Oregon St",
   "city": "Fresno",
-  "clock": "9:01",
+  "clock": "5:13",
   "conf_comp": false,
-  "detail": "9:01 - 3rd",
-  "down": null,
+  "detail": "5:13 - 3rd",
+  "down": "1st & 10 at FRES 45",
   "espn_id": "401860927",
   "final": false,
   "home_abbr": "FRES",
@@ -1222,7 +1222,7 @@
    {
     "cat": "PASS",
     "team": "away",
-    "val": "15/19, 162 YDS, 2 TD",
+    "val": "16/20, 162 YDS, 2 TD",
     "who": "M. Murphy"
    },
    {
@@ -1252,7 +1252,7 @@
   "period": 3,
   "poss": "away",
   "redzone": false,
-  "spot": null,
+  "spot": "FRES 45",
   "state": "CA",
   "status": "In Progress",
   "venue": "Valley Children's Stadium"
@@ -2185,14 +2185,14 @@
   "away_rank": 99,
   "away_short": "Texas St",
   "city": "Logan",
-  "clock": "1:14",
+  "clock": "0:00",
   "conf_comp": false,
-  "detail": "1:14 - 3rd",
-  "down": "3rd & Goal at TXST 13",
+  "detail": "End of 3rd",
+  "down": "2nd & 10 at TXST 12",
   "espn_id": "401860928",
   "final": false,
   "home_abbr": "USU",
-  "home_r": "20",
+  "home_r": "27",
   "home_rank": 99,
   "home_short": "Utah State",
   "in_play": true,
@@ -2200,13 +2200,13 @@
    {
     "cat": "PASS",
     "team": "home",
-    "val": "16/27, 320 YDS",
+    "val": "17/28, 323 YDS, 1 TD",
     "who": "M. Hillstead"
    },
    {
     "cat": "RUSH",
     "team": "away",
-    "val": "14 CAR, 55 YDS",
+    "val": "15 CAR, 57 YDS",
     "who": "T. Burgess Jr."
    },
    {
@@ -2224,15 +2224,15 @@
   "line_home": [
    3.0,
    10.0,
-   7.0
+   14.0
   ],
   "neutral": false,
   "period": 3,
-  "poss": "home",
-  "redzone": true,
-  "spot": "TXST 13",
+  "poss": "away",
+  "redzone": false,
+  "spot": "TXST 12",
   "state": "UT",
-  "status": "In Progress",
+  "status": "End of Period",
   "venue": "Maverik Stadium"
  },
  "8fc8552ec633bb09ca2bcb9b15cb6896": {
@@ -3419,10 +3419,10 @@
   "away_rank": 99,
   "away_short": "Sacramento St",
   "city": "Honolulu",
-  "clock": "3:18",
+  "clock": "1:55",
   "conf_comp": false,
-  "detail": "3:18 - 2nd",
-  "down": "2nd & 10 at HAW 20",
+  "detail": "1:55 - 2nd",
+  "down": "2nd & 10 at HAW 33",
   "espn_id": "401864547",
   "final": false,
   "home_abbr": "HAW",
@@ -3434,7 +3434,7 @@
    {
     "cat": "PASS",
     "team": "home",
-    "val": "14/20, 115 YDS",
+    "val": "15/23, 127 YDS",
     "who": "B. Jurgensen"
    },
    {
@@ -3462,7 +3462,7 @@
   "period": 2,
   "poss": "home",
   "redzone": false,
-  "spot": "HAW 20",
+  "spot": "HAW 33",
   "state": "HI",
   "status": "In Progress",
   "venue": "Clarence T.C. Ching Athletics Complex"
@@ -4217,10 +4217,10 @@
   "away_rank": 99,
   "away_short": "Arizona St",
   "city": "Tucson",
-  "clock": "8:30",
+  "clock": "7:30",
   "conf_comp": true,
-  "detail": "8:30 - 4th",
-  "down": "1st & 10 at ARIZ 18",
+  "detail": "7:30 - 4th",
+  "down": "4th & 1 at ARIZ 27",
   "espn_id": "401856873",
   "final": false,
   "home_abbr": "ARIZ",
@@ -4264,7 +4264,7 @@
   "period": 4,
   "poss": "home",
   "redzone": false,
-  "spot": "ARIZ 18",
+  "spot": "ARIZ 27",
   "state": "AZ",
   "status": "In Progress",
   "venue": "Casino Del Sol Stadium"
