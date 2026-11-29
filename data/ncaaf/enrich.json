@@ -627,9 +627,9 @@
   "away_rank": 99,
   "away_short": "Baylor",
   "city": "Houston",
-  "clock": "0:16",
+  "clock": "0:01",
   "conf_comp": true,
-  "detail": "0:16 - 4th",
+  "detail": "0:01 - 4th",
   "down": null,
   "espn_id": "401856874",
   "final": false,
@@ -1203,14 +1203,14 @@
  },
  "59c0c40d83de9865c9f8da6344349353": {
   "away_abbr": "ORST",
-  "away_r": "31",
+  "away_r": "37",
   "away_rank": 99,
   "away_short": "Oregon St",
   "city": "Fresno",
-  "clock": "7:42",
+  "clock": "6:04",
   "conf_comp": false,
-  "detail": "7:42 - 4th",
-  "down": "2nd & 10 at FRES 35",
+  "detail": "6:04 - 4th",
+  "down": null,
   "espn_id": "401860927",
   "final": false,
   "home_abbr": "FRES",
@@ -1242,7 +1242,7 @@
    7.0,
    14.0,
    3.0,
-   7.0
+   13.0
   ],
   "line_home": [
    7.0,
@@ -1252,9 +1252,9 @@
   ],
   "neutral": false,
   "period": 4,
-  "poss": "home",
+  "poss": null,
   "redzone": false,
-  "spot": "FRES 35",
+  "spot": null,
   "state": "CA",
   "status": "In Progress",
   "venue": "Valley Children's Stadium"
@@ -2187,10 +2187,10 @@
   "away_rank": 99,
   "away_short": "Texas St",
   "city": "Logan",
-  "clock": "7:43",
+  "clock": "4:18",
   "conf_comp": false,
-  "detail": "7:43 - 4th",
-  "down": "1st & 10 at USU 33",
+  "detail": "4:18 - 4th",
+  "down": "4th & 8 at USU 46",
   "espn_id": "401860928",
   "final": false,
   "home_abbr": "USU",
@@ -2202,7 +2202,7 @@
    {
     "cat": "PASS",
     "team": "home",
-    "val": "18/30, 326 YDS, 1 TD",
+    "val": "18/31, 326 YDS, 1 TD",
     "who": "M. Hillstead"
    },
    {
@@ -2234,7 +2234,7 @@
   "period": 4,
   "poss": "home",
   "redzone": false,
-  "spot": "USU 33",
+  "spot": "USU 46",
   "state": "UT",
   "status": "In Progress",
   "venue": "Maverik Stadium"
@@ -3423,10 +3423,10 @@
   "away_rank": 99,
   "away_short": "Sacramento St",
   "city": "Honolulu",
-  "clock": "11:58",
+  "clock": "8:47",
   "conf_comp": false,
-  "detail": "11:58 - 3rd",
-  "down": "3rd & 4 at SAC 42",
+  "detail": "8:47 - 3rd",
+  "down": "4th & 21 at HAW 10",
   "espn_id": "401864547",
   "final": false,
   "home_abbr": "HAW",
@@ -3438,7 +3438,7 @@
    {
     "cat": "PASS",
     "team": "home",
-    "val": "20/29, 174 YDS",
+    "val": "22/32, 186 YDS",
     "who": "B. Jurgensen"
    },
    {
@@ -3466,9 +3466,9 @@
   ],
   "neutral": false,
   "period": 3,
-  "poss": "away",
+  "poss": "home",
   "redzone": false,
-  "spot": "SAC 42",
+  "spot": "HAW 10",
   "state": "HI",
   "status": "In Progress",
   "venue": "Clarence T.C. Ching Athletics Complex"
@@ -4234,7 +4234,26 @@
   "home_rank": 16,
   "home_short": "Arizona",
   "in_play": false,
-  "leaders": [],
+  "leaders": [
+   {
+    "cat": "PASS",
+    "team": "away",
+    "val": "30/53, 369 YDS, 2 TD",
+    "who": "J. Fette"
+   },
+   {
+    "cat": "RUSH",
+    "team": "away",
+    "val": "15 CAR, 53 YDS, 1 TD",
+    "who": "C. Mack"
+   },
+   {
+    "cat": "REC",
+    "team": "away",
+    "val": "12 REC, 173 YDS, 2 TD",
+    "who": "R. Harris"
+   }
+  ],
   "line_away": [
    7.0,
    0.0,
