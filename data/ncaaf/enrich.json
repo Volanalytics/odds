@@ -627,10 +627,10 @@
   "away_rank": 99,
   "away_short": "Baylor",
   "city": "Houston",
-  "clock": "0:00",
+  "clock": "15:00",
   "conf_comp": true,
-  "detail": "Halftime",
-  "down": null,
+  "detail": "15:00 - 3rd",
+  "down": "1st & 10 at HOU 25",
   "espn_id": "401856874",
   "final": false,
   "home_abbr": "HOU",
@@ -660,19 +660,21 @@
   ],
   "line_away": [
    0.0,
-   13.0
+   13.0,
+   0.0
   ],
   "line_home": [
    14.0,
+   0.0,
    0.0
   ],
   "neutral": false,
-  "period": 2,
+  "period": 3,
   "poss": null,
   "redzone": false,
-  "spot": null,
+  "spot": "HOU 25",
   "state": "TX",
-  "status": "Halftime",
+  "status": "In Progress",
   "venue": "TDECU Stadium"
  },
  "426658869d8f93e891cad97029725975": {
@@ -1203,9 +1205,9 @@
   "away_rank": 99,
   "away_short": "Oregon St",
   "city": "Fresno",
-  "clock": "4:45",
+  "clock": "2:00",
   "conf_comp": false,
-  "detail": "4:45 - 2nd",
+  "detail": "2:00 - 2nd",
   "down": null,
   "espn_id": "401860927",
   "final": false,
@@ -1218,7 +1220,7 @@
    {
     "cat": "PASS",
     "team": "home",
-    "val": "6/11, 95 YDS, 1 TD",
+    "val": "6/10, 95 YDS, 1 TD",
     "who": "J. Mandal"
    },
    {
@@ -1244,7 +1246,7 @@
   ],
   "neutral": false,
   "period": 2,
-  "poss": null,
+  "poss": "away",
   "redzone": false,
   "spot": null,
   "state": "CA",
@@ -1543,13 +1545,13 @@
  },
  "6474599b7377102869153e25af140533": {
   "away_abbr": "WASH",
-  "away_r": "27",
+  "away_r": "33",
   "away_rank": 24,
   "away_short": "Washington",
   "city": "Eugene",
   "clock": "0:00",
   "conf_comp": true,
-  "detail": "OT",
+  "detail": "2OT",
   "down": null,
   "espn_id": "401858541",
   "final": false,
@@ -1562,7 +1564,7 @@
    {
     "cat": "PASS",
     "team": "away",
-    "val": "27/38, 267 YDS, 2 TD",
+    "val": "28/39, 270 YDS, 3 TD",
     "who": "D. Williams Jr."
    },
    {
@@ -1583,19 +1585,21 @@
    10.0,
    7.0,
    7.0,
-   0.0
+   0.0,
+   6.0
   ],
   "line_home": [
    0.0,
    6.0,
    7.0,
    14.0,
+   0.0,
    0.0
   ],
   "neutral": false,
-  "period": 5,
-  "poss": "away",
-  "redzone": false,
+  "period": 6,
+  "poss": null,
+  "redzone": true,
   "spot": null,
   "state": "OR",
   "status": "In Progress",
@@ -2177,14 +2181,14 @@
   "away_rank": 99,
   "away_short": "Texas St",
   "city": "Logan",
-  "clock": "0:01",
+  "clock": "0:00",
   "conf_comp": false,
-  "detail": "0:01 - 2nd",
+  "detail": "Halftime",
   "down": null,
   "espn_id": "401860928",
   "final": false,
   "home_abbr": "USU",
-  "home_r": "6",
+  "home_r": "13",
   "home_rank": 99,
   "home_short": "Utah State",
   "in_play": true,
@@ -2214,15 +2218,15 @@
   ],
   "line_home": [
    3.0,
-   3.0
+   10.0
   ],
   "neutral": false,
   "period": 2,
-  "poss": "home",
+  "poss": null,
   "redzone": false,
   "spot": null,
   "state": "UT",
-  "status": "In Progress",
+  "status": "Halftime",
   "venue": "Maverik Stadium"
  },
  "8fc8552ec633bb09ca2bcb9b15cb6896": {
@@ -2405,23 +2409,23 @@
   "away_rank": 99,
   "away_short": "Nevada",
   "city": "Las Vegas",
-  "clock": "15:00",
+  "clock": "14:15",
   "conf_comp": true,
-  "detail": "15:00 - 4th",
-  "down": "2nd & 10 at UNLV 47",
+  "detail": "14:15 - 4th",
+  "down": null,
   "espn_id": "401864548",
   "final": false,
   "home_abbr": "UNLV",
-  "home_r": "20",
+  "home_r": "27",
   "home_rank": 99,
   "home_short": "UNLV",
   "in_play": true,
   "leaders": [
    {
     "cat": "PASS",
-    "team": "away",
-    "val": "13/18, 129 YDS, 1 TD",
-    "who": "A. Bianco"
+    "team": "home",
+    "val": "13/20, 142 YDS, 2 TD",
+    "who": "J. Arnold"
    },
    {
     "cat": "RUSH",
@@ -2446,13 +2450,13 @@
    3.0,
    14.0,
    3.0,
-   0.0
+   7.0
   ],
   "neutral": false,
   "period": 4,
-  "poss": "home",
+  "poss": null,
   "redzone": false,
-  "spot": "UNLV 47",
+  "spot": null,
   "state": "NV",
   "status": "In Progress",
   "venue": "Allegiant Stadium"
@@ -3357,14 +3361,14 @@
  },
  "bf095bfbd7595f50c6a6062add4655f6": {
   "away_abbr": "SAC",
-  "away_r": "0",
+  "away_r": "7",
   "away_rank": 99,
   "away_short": "Sacramento St",
   "city": "Honolulu",
-  "clock": "8:31",
+  "clock": "8:26",
   "conf_comp": false,
-  "detail": "8:31 - 1st",
-  "down": "3rd & 10 at HAW 11",
+  "detail": "8:26 - 1st",
+  "down": "1st & 10 at HAW 20",
   "espn_id": "401864547",
   "final": false,
   "home_abbr": "HAW",
@@ -3381,9 +3385,9 @@
    },
    {
     "cat": "RUSH",
-    "team": "home",
-    "val": "1 CAR, 5 YDS",
-    "who": "C. Barfield"
+    "team": "away",
+    "val": "3 CAR, 13 YDS, 1 TD",
+    "who": "I. Ene"
    },
    {
     "cat": "REC",
@@ -3393,16 +3397,16 @@
    }
   ],
   "line_away": [
-   0.0
+   7.0
   ],
   "line_home": [
    0.0
   ],
   "neutral": false,
   "period": 1,
-  "poss": "away",
-  "redzone": true,
-  "spot": "HAW 11",
+  "poss": null,
+  "redzone": false,
+  "spot": "HAW 20",
   "state": "HI",
   "status": "In Progress",
   "venue": "Clarence T.C. Ching Athletics Complex"
@@ -4157,10 +4161,10 @@
   "away_rank": 99,
   "away_short": "Arizona St",
   "city": "Tucson",
-  "clock": "0:00",
+  "clock": "12:17",
   "conf_comp": true,
-  "detail": "Halftime",
-  "down": null,
+  "detail": "12:17 - 3rd",
+  "down": "1st & 10 at ARIZ 49",
   "espn_id": "401856873",
   "final": false,
   "home_abbr": "ARIZ",
@@ -4172,37 +4176,39 @@
    {
     "cat": "PASS",
     "team": "away",
-    "val": "16/31, 229 YDS, 1 TD",
+    "val": "18/34, 244 YDS, 1 TD",
     "who": "J. Fette"
    },
    {
     "cat": "RUSH",
-    "team": "home",
-    "val": "3 CAR, 19 YDS",
-    "who": "Q. Craig"
+    "team": "away",
+    "val": "7 CAR, 22 YDS",
+    "who": "C. Mack"
    },
    {
     "cat": "REC",
     "team": "away",
-    "val": "5 REC, 125 YDS, 1 TD",
+    "val": "6 REC, 133 YDS, 1 TD",
     "who": "R. Harris"
    }
   ],
   "line_away": [
    7.0,
+   0.0,
    0.0
   ],
   "line_home": [
    14.0,
-   28.0
+   28.0,
+   0.0
   ],
   "neutral": false,
-  "period": 2,
-  "poss": null,
+  "period": 3,
+  "poss": "away",
   "redzone": false,
-  "spot": null,
+  "spot": "ARIZ 49",
   "state": "AZ",
-  "status": "Halftime",
+  "status": "In Progress",
   "venue": "Casino Del Sol Stadium"
  },
  "f88bd531ffad85e814601239984360c9": {
