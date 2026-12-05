@@ -101,14 +101,14 @@
   "away_rank": 99,
   "away_short": "N Dakota St",
   "city": "Albuquerque",
-  "clock": "5:49",
+  "clock": "5:45",
   "conf_comp": false,
-  "detail": "5:49 - 2nd",
-  "down": "4th & Goal at NDSU 1",
+  "detail": "5:45 - 2nd",
+  "down": null,
   "espn_id": "401874049",
   "final": false,
   "home_abbr": "UNM",
-  "home_r": "2",
+  "home_r": "10",
   "home_rank": 99,
   "home_short": "New Mexico",
   "in_play": true,
@@ -122,7 +122,7 @@
    {
     "cat": "RUSH",
     "team": "home",
-    "val": "8 CAR, 23 YDS",
+    "val": "9 CAR, 24 YDS, 1 TD",
     "who": "K. Sibley"
    },
    {
@@ -138,13 +138,13 @@
   ],
   "line_home": [
    2.0,
-   0.0
+   8.0
   ],
   "neutral": false,
   "period": 2,
-  "poss": "home",
+  "poss": null,
   "redzone": true,
-  "spot": "NDSU 1",
+  "spot": null,
   "state": "NM",
   "status": "In Progress",
   "venue": "University Stadium (NM)"
@@ -305,14 +305,14 @@
  },
  "a91ec7ebf1a48ebc073c185bcc4feff5": {
   "away_abbr": "SDSU",
-  "away_r": "3",
+  "away_r": "9",
   "away_rank": 99,
   "away_short": "San Diego St",
   "city": "Boise",
-  "clock": "12:09",
+  "clock": "10:03",
   "conf_comp": false,
-  "detail": "12:09 - 4th",
-  "down": "2nd & 8 at BOIS 19",
+  "detail": "10:03 - 4th",
+  "down": null,
   "espn_id": "401869542",
   "final": false,
   "home_abbr": "BOIS",
@@ -324,7 +324,7 @@
    {
     "cat": "PASS",
     "team": "home",
-    "val": "14/24, 162 YDS, 1 INT",
+    "val": "14/26, 162 YDS, 1 INT",
     "who": "M. Madsen"
    },
    {
@@ -335,16 +335,16 @@
    },
    {
     "cat": "REC",
-    "team": "home",
-    "val": "4 REC, 53 YDS",
-    "who": "R. Jones"
+    "team": "away",
+    "val": "4 REC, 65 YDS",
+    "who": "N. Acevedo"
    }
   ],
   "line_away": [
    0.0,
    3.0,
    0.0,
-   0.0
+   6.0
   ],
   "line_home": [
    8.0,
@@ -354,9 +354,9 @@
   ],
   "neutral": false,
   "period": 4,
-  "poss": "home",
-  "redzone": false,
-  "spot": "BOIS 19",
+  "poss": null,
+  "redzone": true,
+  "spot": null,
   "state": "ID",
   "status": "In Progress",
   "venue": "Albertsons Stadium"
@@ -569,10 +569,10 @@
   "away_rank": 9,
   "away_short": "Texas Tech",
   "city": "Arlington",
-  "clock": "7:23",
+  "clock": "5:29",
   "conf_comp": false,
-  "detail": "7:23 - 3rd",
-  "down": "3rd & 1 at TTU 41",
+  "detail": "5:29 - 3rd",
+  "down": "1st & 10 at TTU 28",
   "espn_id": "401869533",
   "final": false,
   "home_abbr": "UTAH",
@@ -584,14 +584,14 @@
    {
     "cat": "PASS",
     "team": "home",
-    "val": "10/19, 170 YDS, 2 TD, 1 INT",
+    "val": "10/20, 170 YDS, 2 TD, 1 INT",
     "who": "D. Dampier"
    },
    {
     "cat": "RUSH",
-    "team": "home",
-    "val": "15 CAR, 72 YDS",
-    "who": "D. Dampier"
+    "team": "away",
+    "val": "11 CAR, 65 YDS",
+    "who": "T. Castellanos"
    },
    {
     "cat": "REC",
@@ -612,9 +612,9 @@
   ],
   "neutral": true,
   "period": 3,
-  "poss": "home",
+  "poss": "away",
   "redzone": false,
-  "spot": "TTU 41",
+  "spot": "TTU 28",
   "state": "TX",
   "status": "In Progress",
   "venue": "AT&T Stadium"
