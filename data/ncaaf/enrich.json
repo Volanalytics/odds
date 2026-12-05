@@ -197,14 +197,14 @@
   "away_rank": 99,
   "away_short": "Louisiana Tech",
   "city": "Statesboro",
-  "clock": "1:18",
+  "clock": "1:04",
   "conf_comp": false,
-  "detail": "1:18 - 2nd",
-  "down": "1st & Goal at LT 6",
+  "detail": "1:04 - 2nd",
+  "down": "1st & 10 at LT 25",
   "espn_id": "401869546",
   "final": false,
   "home_abbr": "GASO",
-  "home_r": "21",
+  "home_r": "24",
   "home_rank": 99,
   "home_short": "GA Southern",
   "in_play": true,
@@ -212,7 +212,7 @@
    {
     "cat": "PASS",
     "team": "home",
-    "val": "15/25, 255 YDS, 2 TD, 1 INT",
+    "val": "15/26, 255 YDS, 2 TD, 1 INT",
     "who": "M. Johnson"
    },
    {
@@ -234,13 +234,13 @@
   ],
   "line_home": [
    14.0,
-   7.0
+   10.0
   ],
   "neutral": false,
   "period": 2,
-  "poss": "home",
-  "redzone": true,
-  "spot": "LT 6",
+  "poss": null,
+  "redzone": false,
+  "spot": "LT 25",
   "state": "GA",
   "status": "In Progress",
   "venue": "Allen E. Paulson Stadium"
@@ -299,10 +299,10 @@
   "away_rank": 99,
   "away_short": "San Diego St",
   "city": "Boise",
-  "clock": "5:08",
+  "clock": "2:58",
   "conf_comp": false,
-  "detail": "5:08 - 1st",
-  "down": "3rd & 12 at BOIS 16",
+  "detail": "2:58 - 1st",
+  "down": "2nd & 8 at BOIS 34",
   "espn_id": "401869542",
   "final": false,
   "home_abbr": "BOIS",
@@ -314,13 +314,13 @@
    {
     "cat": "PASS",
     "team": "home",
-    "val": "2/4, 16 YDS",
+    "val": "3/6, 22 YDS, 1 INT",
     "who": "M. Madsen"
    },
    {
     "cat": "RUSH",
     "team": "home",
-    "val": "4 CAR, 24 YDS",
+    "val": "6 CAR, 26 YDS",
     "who": "D. Riley"
    },
    {
@@ -338,9 +338,9 @@
   ],
   "neutral": false,
   "period": 1,
-  "poss": "away",
-  "redzone": true,
-  "spot": "BOIS 16",
+  "poss": "home",
+  "redzone": false,
+  "spot": "BOIS 34",
   "state": "ID",
   "status": "In Progress",
   "venue": "Albertsons Stadium"
@@ -399,10 +399,10 @@
   "away_rank": 99,
   "away_short": "Jax State",
   "city": "Lynchburg",
-  "clock": "0:00",
+  "clock": "12:01",
   "conf_comp": false,
-  "detail": "End of 3rd",
-  "down": "1st & 10 at LIB 28",
+  "detail": "12:01 - 4th",
+  "down": "2nd & 9 at LIB 16",
   "espn_id": "401869535",
   "final": false,
   "home_abbr": "LIB",
@@ -414,7 +414,7 @@
    {
     "cat": "PASS",
     "team": "away",
-    "val": "18/26, 152 YDS",
+    "val": "20/28, 166 YDS",
     "who": "C. Creel"
    },
    {
@@ -433,18 +433,20 @@
   "line_away": [
    0.0,
    3.0,
-   7.0
+   7.0,
+   0.0
   ],
   "line_home": [
    0.0,
    10.0,
-   7.0
+   7.0,
+   0.0
   ],
   "neutral": false,
-  "period": 3,
+  "period": 4,
   "poss": "away",
-  "redzone": false,
-  "spot": "LIB 28",
+  "redzone": true,
+  "spot": "LIB 16",
   "state": "VA",
   "status": "In Progress",
   "venue": "Williams Stadium (VA)"
@@ -551,9 +553,9 @@
   "away_rank": 9,
   "away_short": "Texas Tech",
   "city": "Arlington",
-  "clock": "9:09",
+  "clock": "6:30",
   "conf_comp": false,
-  "detail": "9:09 - 1st",
+  "detail": "6:30 - 1st",
   "down": null,
   "espn_id": "401869533",
   "final": false,
@@ -590,8 +592,8 @@
   ],
   "neutral": true,
   "period": 1,
-  "poss": null,
-  "redzone": false,
+  "poss": "home",
+  "redzone": true,
   "spot": null,
   "state": "TX",
   "status": "In Progress",
