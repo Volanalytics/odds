@@ -101,10 +101,10 @@
   "away_rank": 99,
   "away_short": "N Dakota St",
   "city": "Albuquerque",
-  "clock": "9:24",
+  "clock": "6:12",
   "conf_comp": false,
-  "detail": "9:24 - 2nd",
-  "down": "1st & 10 at NDSU 42",
+  "detail": "6:12 - 2nd",
+  "down": "2nd & Goal at NDSU 8",
   "espn_id": "401874049",
   "final": false,
   "home_abbr": "UNM",
@@ -116,14 +116,14 @@
    {
     "cat": "PASS",
     "team": "home",
-    "val": "7/15, 84 YDS, 1 INT",
+    "val": "9/17, 100 YDS, 1 INT",
     "who": "L. Moga"
    },
    {
     "cat": "RUSH",
-    "team": "away",
-    "val": "3 CAR, 10 YDS",
-    "who": "M. Mitchell"
+    "team": "home",
+    "val": "8 CAR, 23 YDS",
+    "who": "K. Sibley"
    },
    {
     "cat": "REC",
@@ -143,8 +143,8 @@
   "neutral": false,
   "period": 2,
   "poss": "home",
-  "redzone": false,
-  "spot": "NDSU 42",
+  "redzone": true,
+  "spot": "NDSU 8",
   "state": "NM",
   "status": "In Progress",
   "venue": "University Stadium (NM)"
@@ -203,17 +203,17 @@
   "away_rank": 99,
   "away_short": "Louisiana Tech",
   "city": "Statesboro",
-  "clock": "1:52",
+  "clock": "0:00",
   "conf_comp": false,
-  "detail": "1:52 - 4th",
-  "down": "2nd & 7 at LT 31",
+  "detail": "Final",
+  "down": null,
   "espn_id": "401869546",
-  "final": false,
+  "final": true,
   "home_abbr": "GASO",
   "home_r": "41",
   "home_rank": 99,
   "home_short": "GA Southern",
-  "in_play": true,
+  "in_play": false,
   "leaders": [
    {
     "cat": "PASS",
@@ -248,11 +248,11 @@
   ],
   "neutral": false,
   "period": 4,
-  "poss": "home",
+  "poss": null,
   "redzone": false,
-  "spot": "LT 31",
+  "spot": null,
   "state": "GA",
-  "status": "In Progress",
+  "status": "Final",
   "venue": "Allen E. Paulson Stadium"
  },
  "95fd102b4a525d900e4ef4991a705bba": {
@@ -309,10 +309,10 @@
   "away_rank": 99,
   "away_short": "San Diego St",
   "city": "Boise",
-  "clock": "0:00",
+  "clock": "13:38",
   "conf_comp": false,
-  "detail": "End of 3rd",
-  "down": "3rd & 10 at SDSU 20",
+  "detail": "13:38 - 4th",
+  "down": "4th & 4 at SDSU 39",
   "espn_id": "401869542",
   "final": false,
   "home_abbr": "BOIS",
@@ -343,18 +343,20 @@
   "line_away": [
    0.0,
    3.0,
+   0.0,
    0.0
   ],
   "line_home": [
    8.0,
    13.0,
+   0.0,
    0.0
   ],
   "neutral": false,
-  "period": 3,
+  "period": 4,
   "poss": "away",
   "redzone": false,
-  "spot": "SDSU 20",
+  "spot": "SDSU 39",
   "state": "ID",
   "status": "In Progress",
   "venue": "Albertsons Stadium"
@@ -567,10 +569,10 @@
   "away_rank": 9,
   "away_short": "Texas Tech",
   "city": "Arlington",
-  "clock": "10:10",
+  "clock": "8:49",
   "conf_comp": false,
-  "detail": "10:10 - 3rd",
-  "down": null,
+  "detail": "8:49 - 3rd",
+  "down": "1st & 10 at 50",
   "espn_id": "401869533",
   "final": false,
   "home_abbr": "UTAH",
@@ -581,9 +583,9 @@
   "leaders": [
    {
     "cat": "PASS",
-    "team": "away",
-    "val": "12/24, 166 YDS, 2 TD",
-    "who": "T. Castellanos"
+    "team": "home",
+    "val": "10/19, 170 YDS, 2 TD, 1 INT",
+    "who": "D. Dampier"
    },
    {
     "cat": "RUSH",
@@ -594,7 +596,7 @@
    {
     "cat": "REC",
     "team": "home",
-    "val": "4 REC, 80 YDS, 1 TD",
+    "val": "5 REC, 92 YDS, 1 TD",
     "who": "B. Pegan"
    }
   ],
@@ -610,9 +612,9 @@
   ],
   "neutral": true,
   "period": 3,
-  "poss": null,
-  "redzone": true,
-  "spot": null,
+  "poss": "home",
+  "redzone": false,
+  "spot": "50",
   "state": "TX",
   "status": "In Progress",
   "venue": "AT&T Stadium"
