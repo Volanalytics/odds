@@ -97,14 +97,14 @@
  },
  "30ee5ae0bc59c273c7af14e8d87d3e05": {
   "away_abbr": "NDSU",
-  "away_r": "0",
+  "away_r": "3",
   "away_rank": 99,
   "away_short": "N Dakota St",
   "city": "Albuquerque",
-  "clock": "3:13",
+  "clock": "1:17",
   "conf_comp": false,
-  "detail": "3:13 - 1st",
-  "down": "1st & 10 at NDSU 47",
+  "detail": "1:17 - 1st",
+  "down": "1st & 10 at UNM 25",
   "espn_id": "401874049",
   "final": false,
   "home_abbr": "UNM",
@@ -116,33 +116,33 @@
    {
     "cat": "PASS",
     "team": "away",
-    "val": "4/9, 37 YDS",
+    "val": "5/11, 68 YDS",
     "who": "N. Hayes"
    },
    {
     "cat": "RUSH",
     "team": "away",
-    "val": "1 CAR, 5 YDS",
+    "val": "2 CAR, 8 YDS",
     "who": "M. Mitchell"
    },
    {
     "cat": "REC",
-    "team": "home",
-    "val": "1 REC, 27 YDS",
-    "who": "C. Keith"
+    "team": "away",
+    "val": "1 REC, 35 YDS",
+    "who": "M. Collins"
    }
   ],
   "line_away": [
-   0.0
+   3.0
   ],
   "line_home": [
    2.0
   ],
   "neutral": false,
   "period": 1,
-  "poss": "away",
+  "poss": null,
   "redzone": false,
-  "spot": "NDSU 47",
+  "spot": "UNM 25",
   "state": "NM",
   "status": "In Progress",
   "venue": "University Stadium (NM)"
@@ -201,9 +201,9 @@
   "away_rank": 99,
   "away_short": "Louisiana Tech",
   "city": "Statesboro",
-  "clock": "0:00",
+  "clock": "12:40",
   "conf_comp": false,
-  "detail": "End of 3rd",
+  "detail": "12:40 - 4th",
   "down": null,
   "espn_id": "401869546",
   "final": false,
@@ -216,7 +216,7 @@
    {
     "cat": "PASS",
     "team": "home",
-    "val": "18/30, 271 YDS, 2 TD, 1 INT",
+    "val": "19/31, 309 YDS, 2 TD, 1 INT",
     "who": "M. Johnson"
    },
    {
@@ -228,22 +228,24 @@
    {
     "cat": "REC",
     "team": "home",
-    "val": "9 REC, 93 YDS",
+    "val": "10 REC, 131 YDS",
     "who": "J. Dallas"
    }
   ],
   "line_away": [
    7.0,
    10.0,
+   0.0,
    0.0
   ],
   "line_home": [
    14.0,
    10.0,
-   14.0
+   14.0,
+   0.0
   ],
   "neutral": false,
-  "period": 3,
+  "period": 4,
   "poss": null,
   "redzone": false,
   "spot": null,
@@ -305,10 +307,10 @@
   "away_rank": 99,
   "away_short": "San Diego St",
   "city": "Boise",
-  "clock": "0:00",
+  "clock": "13:13",
   "conf_comp": false,
-  "detail": "Halftime",
-  "down": null,
+  "detail": "13:13 - 3rd",
+  "down": "1st & Goal at BOIS 9",
   "espn_id": "401869542",
   "final": false,
   "home_abbr": "BOIS",
@@ -325,9 +327,9 @@
    },
    {
     "cat": "RUSH",
-    "team": "home",
-    "val": "11 CAR, 43 YDS",
-    "who": "D. Riley"
+    "team": "away",
+    "val": "9 CAR, 92 YDS",
+    "who": "J. Kinnard"
    },
    {
     "cat": "REC",
@@ -338,19 +340,21 @@
   ],
   "line_away": [
    0.0,
-   3.0
+   3.0,
+   0.0
   ],
   "line_home": [
    8.0,
-   13.0
+   13.0,
+   0.0
   ],
   "neutral": false,
-  "period": 2,
-  "poss": null,
-  "redzone": false,
-  "spot": null,
+  "period": 3,
+  "poss": "away",
+  "redzone": true,
+  "spot": "BOIS 9",
   "state": "ID",
-  "status": "Halftime",
+  "status": "In Progress",
   "venue": "Albertsons Stadium"
  },
  "b068208fbe9e48086225135cd7490938": {
@@ -561,9 +565,9 @@
   "away_rank": 9,
   "away_short": "Texas Tech",
   "city": "Arlington",
-  "clock": "0:14",
+  "clock": "0:00",
   "conf_comp": false,
-  "detail": "0:14 - 2nd",
+  "detail": "Halftime",
   "down": null,
   "espn_id": "401869533",
   "final": false,
@@ -576,7 +580,7 @@
    {
     "cat": "PASS",
     "team": "home",
-    "val": "7/16, 145 YDS, 2 TD, 1 INT",
+    "val": "8/17, 151 YDS, 2 TD, 1 INT",
     "who": "D. Dampier"
    },
    {
@@ -602,11 +606,11 @@
   ],
   "neutral": true,
   "period": 2,
-  "poss": "home",
+  "poss": null,
   "redzone": false,
   "spot": null,
   "state": "TX",
-  "status": "In Progress",
+  "status": "Halftime",
   "venue": "AT&T Stadium"
  }
 }
