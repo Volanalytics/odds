@@ -101,10 +101,10 @@
   "away_rank": 99,
   "away_short": "N Dakota St",
   "city": "Albuquerque",
-  "clock": "1:16",
+  "clock": "1:01",
   "conf_comp": false,
-  "detail": "1:16 - 2nd",
-  "down": "1st & Goal at UNM 10",
+  "detail": "1:01 - 2nd",
+  "down": null,
   "espn_id": "401874049",
   "final": false,
   "home_abbr": "UNM",
@@ -116,13 +116,13 @@
    {
     "cat": "PASS",
     "team": "away",
-    "val": "7/19, 149 YDS",
+    "val": "8/20, 150 YDS",
     "who": "N. Hayes"
    },
    {
     "cat": "RUSH",
     "team": "away",
-    "val": "6 CAR, 57 YDS",
+    "val": "7 CAR, 59 YDS",
     "who": "M. Mitchell"
    },
    {
@@ -143,8 +143,8 @@
   "neutral": false,
   "period": 2,
   "poss": "away",
-  "redzone": true,
-  "spot": "UNM 10",
+  "redzone": false,
+  "spot": null,
   "state": "NM",
   "status": "In Progress",
   "venue": "University Stadium (NM)"
@@ -309,10 +309,10 @@
   "away_rank": 99,
   "away_short": "San Diego St",
   "city": "Boise",
-  "clock": "5:31",
+  "clock": "3:50",
   "conf_comp": false,
-  "detail": "5:31 - 4th",
-  "down": null,
+  "detail": "3:50 - 4th",
+  "down": "3rd & 8 at SDSU 40",
   "espn_id": "401869542",
   "final": false,
   "home_abbr": "BOIS",
@@ -354,9 +354,9 @@
   ],
   "neutral": false,
   "period": 4,
-  "poss": null,
+  "poss": "away",
   "redzone": false,
-  "spot": null,
+  "spot": "SDSU 40",
   "state": "ID",
   "status": "In Progress",
   "venue": "Albertsons Stadium"
@@ -569,10 +569,10 @@
   "away_rank": 9,
   "away_short": "Texas Tech",
   "city": "Arlington",
-  "clock": "0:12",
+  "clock": "15:00",
   "conf_comp": false,
-  "detail": "0:12 - 3rd",
-  "down": "4th & 10 at TTU 25",
+  "detail": "15:00 - 4th",
+  "down": "3rd & 10 at UTAH 32",
   "espn_id": "401869533",
   "final": false,
   "home_abbr": "UTAH",
@@ -584,7 +584,7 @@
    {
     "cat": "PASS",
     "team": "home",
-    "val": "12/22, 245 YDS, 3 TD, 1 INT",
+    "val": "12/24, 245 YDS, 3 TD, 1 INT",
     "who": "D. Dampier"
    },
    {
@@ -603,18 +603,20 @@
   "line_away": [
    10.0,
    10.0,
-   13.0
+   13.0,
+   0.0
   ],
   "line_home": [
    0.0,
    14.0,
-   7.0
+   7.0,
+   0.0
   ],
   "neutral": true,
-  "period": 3,
-  "poss": "away",
+  "period": 4,
+  "poss": "home",
   "redzone": false,
-  "spot": "TTU 25",
+  "spot": "UTAH 32",
   "state": "TX",
   "status": "In Progress",
   "venue": "AT&T Stadium"
