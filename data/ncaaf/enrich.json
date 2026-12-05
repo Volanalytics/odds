@@ -197,10 +197,10 @@
   "away_rank": 99,
   "away_short": "Louisiana Tech",
   "city": "Statesboro",
-  "clock": "0:00",
+  "clock": "15:00",
   "conf_comp": false,
-  "detail": "Halftime",
-  "down": null,
+  "detail": "15:00 - 3rd",
+  "down": "2nd & 6 at LT 41",
   "espn_id": "401869546",
   "final": false,
   "home_abbr": "GASO",
@@ -217,9 +217,9 @@
    },
    {
     "cat": "RUSH",
-    "team": "home",
-    "val": "1 CAR, 18 YDS",
-    "who": "A. Smith"
+    "team": "away",
+    "val": "4 CAR, 20 YDS",
+    "who": "T. Kukuk"
    },
    {
     "cat": "REC",
@@ -230,19 +230,21 @@
   ],
   "line_away": [
    7.0,
-   10.0
+   10.0,
+   0.0
   ],
   "line_home": [
    14.0,
-   10.0
+   10.0,
+   0.0
   ],
   "neutral": false,
-  "period": 2,
-  "poss": null,
+  "period": 3,
+  "poss": "away",
   "redzone": false,
-  "spot": null,
+  "spot": "LT 41",
   "state": "GA",
-  "status": "Halftime",
+  "status": "In Progress",
   "venue": "Allen E. Paulson Stadium"
  },
  "95fd102b4a525d900e4ef4991a705bba": {
@@ -299,14 +301,14 @@
   "away_rank": 99,
   "away_short": "San Diego St",
   "city": "Boise",
-  "clock": "7:25",
+  "clock": "3:25",
   "conf_comp": false,
-  "detail": "7:25 - 2nd",
-  "down": null,
+  "detail": "3:25 - 2nd",
+  "down": "1st & Goal at SDSU 8",
   "espn_id": "401869542",
   "final": false,
   "home_abbr": "BOIS",
-  "home_r": "11",
+  "home_r": "17",
   "home_rank": 99,
   "home_short": "Boise St",
   "in_play": true,
@@ -314,20 +316,20 @@
    {
     "cat": "PASS",
     "team": "home",
-    "val": "6/10, 52 YDS, 1 INT",
+    "val": "9/13, 105 YDS, 1 INT",
     "who": "M. Madsen"
    },
    {
     "cat": "RUSH",
     "team": "home",
-    "val": "8 CAR, 35 YDS",
+    "val": "10 CAR, 38 YDS",
     "who": "D. Riley"
    },
    {
     "cat": "REC",
     "team": "home",
-    "val": "3 REC, 28 YDS",
-    "who": "A. Wright"
+    "val": "2 REC, 38 YDS",
+    "who": "Q. Williams Jr."
    }
   ],
   "line_away": [
@@ -336,13 +338,13 @@
   ],
   "line_home": [
    8.0,
-   3.0
+   9.0
   ],
   "neutral": false,
   "period": 2,
-  "poss": null,
-  "redzone": false,
-  "spot": null,
+  "poss": "home",
+  "redzone": true,
+  "spot": "SDSU 8",
   "state": "ID",
   "status": "In Progress",
   "venue": "Albertsons Stadium"
@@ -401,9 +403,9 @@
   "away_rank": 99,
   "away_short": "Jax State",
   "city": "Lynchburg",
-  "clock": "2:00",
+  "clock": "0:03",
   "conf_comp": false,
-  "detail": "2:00 - 4th",
+  "detail": "0:03 - 4th",
   "down": null,
   "espn_id": "401869535",
   "final": false,
@@ -436,7 +438,7 @@
    0.0,
    3.0,
    7.0,
-   7.0
+   10.0
   ],
   "line_home": [
    0.0,
@@ -446,7 +448,7 @@
   ],
   "neutral": false,
   "period": 4,
-  "poss": "away",
+  "poss": null,
   "redzone": false,
   "spot": null,
   "state": "VA",
@@ -551,14 +553,14 @@
  },
  "f88bd531ffad85e814601239984360c9": {
   "away_abbr": "TTU",
-  "away_r": "10",
+  "away_r": "17",
   "away_rank": 9,
   "away_short": "Texas Tech",
   "city": "Arlington",
-  "clock": "12:11",
+  "clock": "12:03",
   "conf_comp": false,
-  "detail": "12:11 - 2nd",
-  "down": "1st & 10 at UTAH 30",
+  "detail": "12:03 - 2nd",
+  "down": null,
   "espn_id": "401869533",
   "final": false,
   "home_abbr": "UTAH",
@@ -588,7 +590,7 @@
   ],
   "line_away": [
    10.0,
-   0.0
+   7.0
   ],
   "line_home": [
    0.0,
@@ -596,9 +598,9 @@
   ],
   "neutral": true,
   "period": 2,
-  "poss": "home",
+  "poss": null,
   "redzone": false,
-  "spot": "UTAH 30",
+  "spot": null,
   "state": "TX",
   "status": "In Progress",
   "venue": "AT&T Stadium"
