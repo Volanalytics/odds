@@ -299,10 +299,10 @@
   "away_rank": 99,
   "away_short": "San Diego St",
   "city": "Boise",
-  "clock": "11:29",
+  "clock": "8:55",
   "conf_comp": false,
-  "detail": "11:29 - 2nd",
-  "down": "1st & 10 at SDSU 25",
+  "detail": "8:55 - 2nd",
+  "down": null,
   "espn_id": "401869542",
   "final": false,
   "home_abbr": "BOIS",
@@ -340,9 +340,9 @@
   ],
   "neutral": false,
   "period": 2,
-  "poss": null,
+  "poss": "away",
   "redzone": false,
-  "spot": "SDSU 25",
+  "spot": null,
   "state": "ID",
   "status": "In Progress",
   "venue": "Albertsons Stadium"
@@ -401,10 +401,10 @@
   "away_rank": 99,
   "away_short": "Jax State",
   "city": "Lynchburg",
-  "clock": "7:26",
+  "clock": "5:55",
   "conf_comp": false,
-  "detail": "7:26 - 4th",
-  "down": "2nd & 5 at LIB 30",
+  "detail": "5:55 - 4th",
+  "down": null,
   "espn_id": "401869535",
   "final": false,
   "home_abbr": "LIB",
@@ -422,7 +422,7 @@
    {
     "cat": "RUSH",
     "team": "home",
-    "val": "13 CAR, 100 YDS, 2 TD",
+    "val": "14 CAR, 102 YDS, 2 TD",
     "who": "K. Davis"
    },
    {
@@ -446,9 +446,9 @@
   ],
   "neutral": false,
   "period": 4,
-  "poss": "home",
+  "poss": "away",
   "redzone": false,
-  "spot": "LIB 30",
+  "spot": null,
   "state": "VA",
   "status": "In Progress",
   "venue": "Williams Stadium (VA)"
@@ -555,10 +555,10 @@
   "away_rank": 9,
   "away_short": "Texas Tech",
   "city": "Arlington",
-  "clock": "0:33",
+  "clock": "15:00",
   "conf_comp": false,
-  "detail": "0:33 - 1st",
-  "down": null,
+  "detail": "15:00 - 2nd",
+  "down": "2nd & 10 at UTAH 27",
   "espn_id": "401869533",
   "final": false,
   "home_abbr": "UTAH",
@@ -587,16 +587,18 @@
    }
   ],
   "line_away": [
-   10.0
+   10.0,
+   0.0
   ],
   "line_home": [
+   0.0,
    0.0
   ],
   "neutral": true,
-  "period": 1,
-  "poss": null,
+  "period": 2,
+  "poss": "home",
   "redzone": false,
-  "spot": null,
+  "spot": "UTAH 27",
   "state": "TX",
   "status": "In Progress",
   "venue": "AT&T Stadium"
