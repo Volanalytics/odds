@@ -101,14 +101,14 @@
   "away_rank": 99,
   "away_short": "N Dakota St",
   "city": "Albuquerque",
-  "clock": "0:29",
+  "clock": "0:00",
   "conf_comp": false,
-  "detail": "0:29 - 2nd",
-  "down": "2nd & 10 at UNM 34",
+  "detail": "Halftime",
+  "down": null,
   "espn_id": "401874049",
   "final": false,
   "home_abbr": "UNM",
-  "home_r": "10",
+  "home_r": "13",
   "home_rank": 99,
   "home_short": "New Mexico",
   "in_play": true,
@@ -138,15 +138,15 @@
   ],
   "line_home": [
    2.0,
-   8.0
+   11.0
   ],
   "neutral": false,
   "period": 2,
-  "poss": "home",
+  "poss": null,
   "redzone": false,
-  "spot": "UNM 34",
+  "spot": null,
   "state": "NM",
-  "status": "In Progress",
+  "status": "Halftime",
   "venue": "University Stadium (NM)"
  },
  "7343d0c535f8836e761813fdfa88c9f1": {
@@ -305,14 +305,14 @@
  },
  "a91ec7ebf1a48ebc073c185bcc4feff5": {
   "away_abbr": "SDSU",
-  "away_r": "10",
+  "away_r": "17",
   "away_rank": 99,
   "away_short": "San Diego St",
   "city": "Boise",
-  "clock": "2:42",
+  "clock": "2:38",
   "conf_comp": false,
-  "detail": "2:42 - 4th",
-  "down": "1st & Goal at BOIS 3",
+  "detail": "2:38 - 4th",
+  "down": "1st & 10 at BOIS 25",
   "espn_id": "401869542",
   "final": false,
   "home_abbr": "BOIS",
@@ -330,7 +330,7 @@
    {
     "cat": "RUSH",
     "team": "away",
-    "val": "12 CAR, 116 YDS",
+    "val": "13 CAR, 117 YDS, 1 TD",
     "who": "J. Kinnard"
    },
    {
@@ -344,7 +344,7 @@
    0.0,
    3.0,
    0.0,
-   7.0
+   14.0
   ],
   "line_home": [
    8.0,
@@ -354,9 +354,9 @@
   ],
   "neutral": false,
   "period": 4,
-  "poss": "away",
-  "redzone": true,
-  "spot": "BOIS 3",
+  "poss": null,
+  "redzone": false,
+  "spot": "BOIS 25",
   "state": "ID",
   "status": "In Progress",
   "venue": "Albertsons Stadium"
@@ -569,10 +569,10 @@
   "away_rank": 9,
   "away_short": "Texas Tech",
   "city": "Arlington",
-  "clock": "12:12",
+  "clock": "10:33",
   "conf_comp": false,
-  "detail": "12:12 - 4th",
-  "down": "1st & 10 at UTAH 13",
+  "detail": "10:33 - 4th",
+  "down": "2nd & 8 at TTU 13",
   "espn_id": "401869533",
   "final": false,
   "home_abbr": "UTAH",
@@ -584,7 +584,7 @@
    {
     "cat": "PASS",
     "team": "home",
-    "val": "13/25, 253 YDS, 3 TD, 1 INT",
+    "val": "16/28, 325 YDS, 3 TD, 1 INT",
     "who": "D. Dampier"
    },
    {
@@ -596,7 +596,7 @@
    {
     "cat": "REC",
     "team": "home",
-    "val": "7 REC, 167 YDS, 2 TD",
+    "val": "9 REC, 226 YDS, 2 TD",
     "who": "B. Pegan"
    }
   ],
@@ -615,8 +615,8 @@
   "neutral": true,
   "period": 4,
   "poss": "home",
-  "redzone": false,
-  "spot": "UTAH 13",
+  "redzone": true,
+  "spot": "TTU 13",
   "state": "TX",
   "status": "In Progress",
   "venue": "AT&T Stadium"
