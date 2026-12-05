@@ -197,14 +197,14 @@
   "away_rank": 99,
   "away_short": "Louisiana Tech",
   "city": "Statesboro",
-  "clock": "4:23",
+  "clock": "4:12",
   "conf_comp": false,
-  "detail": "4:23 - 2nd",
-  "down": "3rd & 4 at LT 5",
+  "detail": "4:12 - 2nd",
+  "down": null,
   "espn_id": "401869546",
   "final": false,
   "home_abbr": "GASO",
-  "home_r": "14",
+  "home_r": "21",
   "home_rank": 99,
   "home_short": "GA Southern",
   "in_play": true,
@@ -224,7 +224,7 @@
    {
     "cat": "REC",
     "team": "home",
-    "val": "3 REC, 80 YDS, 1 TD",
+    "val": "4 REC, 85 YDS, 2 TD",
     "who": "A. Taylor"
    }
   ],
@@ -234,13 +234,13 @@
   ],
   "line_home": [
    14.0,
-   0.0
+   7.0
   ],
   "neutral": false,
   "period": 2,
-  "poss": "home",
-  "redzone": true,
-  "spot": "LT 5",
+  "poss": null,
+  "redzone": false,
+  "spot": null,
   "state": "GA",
   "status": "In Progress",
   "venue": "Allen E. Paulson Stadium"
@@ -299,10 +299,10 @@
   "away_rank": 99,
   "away_short": "San Diego St",
   "city": "Boise",
-  "clock": "11:59",
+  "clock": "9:20",
   "conf_comp": false,
-  "detail": "11:59 - 1st",
-  "down": "1st & 10 at SDSU 34",
+  "detail": "9:20 - 1st",
+  "down": "2nd & 1 at SDSU 2",
   "espn_id": "401869542",
   "final": false,
   "home_abbr": "BOIS",
@@ -314,14 +314,14 @@
    {
     "cat": "PASS",
     "team": "home",
-    "val": "1/2, 10 YDS",
+    "val": "2/4, 16 YDS",
     "who": "M. Madsen"
    },
    {
     "cat": "RUSH",
     "team": "home",
-    "val": "1 CAR, 18 YDS",
-    "who": "M. Madsen"
+    "val": "4 CAR, 24 YDS",
+    "who": "D. Riley"
    },
    {
     "cat": "REC",
@@ -339,8 +339,8 @@
   "neutral": false,
   "period": 1,
   "poss": "home",
-  "redzone": false,
-  "spot": "SDSU 34",
+  "redzone": true,
+  "spot": "SDSU 2",
   "state": "ID",
   "status": "In Progress",
   "venue": "Albertsons Stadium"
@@ -395,14 +395,14 @@
  },
  "b1917ee07022b77bfd3b3d8be9123f28": {
   "away_abbr": "JXST",
-  "away_r": "3",
+  "away_r": "10",
   "away_rank": 99,
   "away_short": "Jax State",
   "city": "Lynchburg",
-  "clock": "6:36",
+  "clock": "3:38",
   "conf_comp": false,
-  "detail": "6:36 - 3rd",
-  "down": "2nd & 5 at LIB 41",
+  "detail": "3:38 - 3rd",
+  "down": null,
   "espn_id": "401869535",
   "final": false,
   "home_abbr": "LIB",
@@ -413,9 +413,9 @@
   "leaders": [
    {
     "cat": "PASS",
-    "team": "home",
-    "val": "9/16, 112 YDS",
-    "who": "D. Purdie"
+    "team": "away",
+    "val": "16/24, 140 YDS",
+    "who": "C. Creel"
    },
    {
     "cat": "RUSH",
@@ -433,7 +433,7 @@
   "line_away": [
    0.0,
    3.0,
-   0.0
+   7.0
   ],
   "line_home": [
    0.0,
@@ -442,9 +442,9 @@
   ],
   "neutral": false,
   "period": 3,
-  "poss": "away",
+  "poss": null,
   "redzone": false,
-  "spot": "LIB 41",
+  "spot": null,
   "state": "VA",
   "status": "In Progress",
   "venue": "Williams Stadium (VA)"
@@ -551,46 +551,50 @@
   "away_rank": 9,
   "away_short": "Texas Tech",
   "city": "Arlington",
-  "clock": "0:00",
+  "clock": "13:10",
   "conf_comp": false,
-  "detail": "12/4 - 8:00 PM EST",
-  "down": null,
+  "detail": "13:10 - 1st",
+  "down": "4th & 5 at TTU 49",
   "espn_id": "401869533",
   "final": false,
   "home_abbr": "UTAH",
   "home_r": "0",
   "home_rank": 2,
   "home_short": "Utah",
-  "in_play": false,
+  "in_play": true,
   "leaders": [
    {
     "cat": "PASS",
-    "team": "home",
-    "val": "2928 YDS, 29 TD, 8 INT",
-    "who": "D. Dampier"
+    "team": "away",
+    "val": "1/4, 14 YDS",
+    "who": "T. Castellanos"
    },
    {
     "cat": "RUSH",
     "team": "away",
-    "val": "164 CAR, 1207 YDS, 9 TD",
-    "who": "J. Williams"
+    "val": "1 CAR, 5 YDS",
+    "who": "T. Castellanos"
    },
    {
     "cat": "REC",
-    "team": "home",
-    "val": "54 REC, 852 YDS, 11 TD",
-    "who": "B. Pegan"
+    "team": "away",
+    "val": "1 REC, 14 YDS",
+    "who": "K. Johnson"
    }
   ],
-  "line_away": [],
-  "line_home": [],
+  "line_away": [
+   0.0
+  ],
+  "line_home": [
+   0.0
+  ],
   "neutral": true,
-  "period": 0,
-  "poss": null,
+  "period": 1,
+  "poss": "away",
   "redzone": false,
-  "spot": null,
+  "spot": "TTU 49",
   "state": "TX",
-  "status": "Scheduled",
+  "status": "In Progress",
   "venue": "AT&T Stadium"
  }
 }
