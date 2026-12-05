@@ -197,46 +197,50 @@
   "away_rank": 99,
   "away_short": "Louisiana Tech",
   "city": "Statesboro",
-  "clock": "0:00",
+  "clock": "12:46",
   "conf_comp": false,
-  "detail": "12/4 - 7:00 PM EST",
+  "detail": "12:46 - 1st",
   "down": null,
   "espn_id": "401869546",
   "final": false,
   "home_abbr": "GASO",
-  "home_r": "0",
+  "home_r": "6",
   "home_rank": 99,
   "home_short": "GA Southern",
-  "in_play": false,
+  "in_play": true,
   "leaders": [
    {
     "cat": "PASS",
     "team": "home",
-    "val": "2801 YDS, 20 TD, 3 INT",
+    "val": "3/4, 57 YDS, 1 TD",
     "who": "M. Johnson"
    },
    {
     "cat": "RUSH",
-    "team": "away",
-    "val": "108 CAR, 439 YDS, 4 TD",
-    "who": "A. Burnette"
+    "team": "home",
+    "val": "1 CAR, 18 YDS",
+    "who": "A. Smith"
    },
    {
     "cat": "REC",
-    "team": "away",
-    "val": "64 REC, 828 YDS, 5 TD",
-    "who": "J. Mickens"
+    "team": "home",
+    "val": "1 REC, 48 YDS, 1 TD",
+    "who": "R. Helms"
    }
   ],
-  "line_away": [],
-  "line_home": [],
+  "line_away": [
+   0.0
+  ],
+  "line_home": [
+   6.0
+  ],
   "neutral": false,
-  "period": 0,
+  "period": 1,
   "poss": null,
-  "redzone": false,
+  "redzone": true,
   "spot": null,
   "state": "GA",
-  "status": "Scheduled",
+  "status": "In Progress",
   "venue": "Allen E. Paulson Stadium"
  },
  "95fd102b4a525d900e4ef4991a705bba": {
@@ -389,10 +393,10 @@
   "away_rank": 99,
   "away_short": "Jax State",
   "city": "Lynchburg",
-  "clock": "5:48",
+  "clock": "3:49",
   "conf_comp": false,
-  "detail": "5:48 - 2nd",
-  "down": null,
+  "detail": "3:49 - 2nd",
+  "down": "1st & 10 at JXST 46",
   "espn_id": "401869535",
   "final": false,
   "home_abbr": "LIB",
@@ -410,7 +414,7 @@
    {
     "cat": "RUSH",
     "team": "home",
-    "val": "5 CAR, 29 YDS",
+    "val": "8 CAR, 58 YDS",
     "who": "K. Davis"
    },
    {
@@ -430,9 +434,9 @@
   ],
   "neutral": false,
   "period": 2,
-  "poss": "away",
+  "poss": "home",
   "redzone": false,
-  "spot": null,
+  "spot": "JXST 46",
   "state": "VA",
   "status": "In Progress",
   "venue": "Williams Stadium (VA)"
