@@ -101,46 +101,50 @@
   "away_rank": 99,
   "away_short": "N Dakota St",
   "city": "Albuquerque",
-  "clock": "0:00",
+  "clock": "12:44",
   "conf_comp": false,
-  "detail": "12/4 - 9:00 PM EST",
-  "down": null,
+  "detail": "12:44 - 1st",
+  "down": "1st & 10 at UNM 39",
   "espn_id": "401874049",
   "final": false,
   "home_abbr": "UNM",
   "home_r": "0",
   "home_rank": 99,
   "home_short": "New Mexico",
-  "in_play": false,
+  "in_play": true,
   "leaders": [
    {
     "cat": "PASS",
     "team": "away",
-    "val": "2054 YDS, 18 TD, 9 INT",
+    "val": "1/1, 11 YDS",
     "who": "N. Hayes"
    },
    {
     "cat": "RUSH",
     "team": "home",
-    "val": "141 CAR, 810 YDS, 7 TD",
+    "val": "1 CAR, 1 YDS",
     "who": "K. Sibley"
    },
    {
     "cat": "REC",
     "team": "away",
-    "val": "57 REC, 843 YDS, 3 TD",
-    "who": "J. Williams"
+    "val": "1 REC, 11 YDS",
+    "who": "C. Kiel"
    }
   ],
-  "line_away": [],
-  "line_home": [],
+  "line_away": [
+   0.0
+  ],
+  "line_home": [
+   0.0
+  ],
   "neutral": false,
-  "period": 0,
-  "poss": null,
+  "period": 1,
+  "poss": "away",
   "redzone": false,
-  "spot": null,
+  "spot": "UNM 39",
   "state": "NM",
-  "status": "Scheduled",
+  "status": "In Progress",
   "venue": "University Stadium (NM)"
  },
  "7343d0c535f8836e761813fdfa88c9f1": {
@@ -197,10 +201,10 @@
   "away_rank": 99,
   "away_short": "Louisiana Tech",
   "city": "Statesboro",
-  "clock": "15:00",
+  "clock": "12:15",
   "conf_comp": false,
-  "detail": "15:00 - 3rd",
-  "down": "2nd & 6 at LT 41",
+  "detail": "12:15 - 3rd",
+  "down": "4th & Goal at GASO 8",
   "espn_id": "401869546",
   "final": false,
   "home_abbr": "GASO",
@@ -240,9 +244,9 @@
   ],
   "neutral": false,
   "period": 3,
-  "poss": "away",
-  "redzone": false,
-  "spot": "LT 41",
+  "poss": "home",
+  "redzone": true,
+  "spot": "GASO 8",
   "state": "GA",
   "status": "In Progress",
   "venue": "Allen E. Paulson Stadium"
@@ -301,14 +305,14 @@
   "away_rank": 99,
   "away_short": "San Diego St",
   "city": "Boise",
-  "clock": "3:25",
+  "clock": "3:18",
   "conf_comp": false,
-  "detail": "3:25 - 2nd",
-  "down": "1st & Goal at SDSU 8",
+  "detail": "3:18 - 2nd",
+  "down": "1st & 10 at SDSU 25",
   "espn_id": "401869542",
   "final": false,
   "home_abbr": "BOIS",
-  "home_r": "17",
+  "home_r": "18",
   "home_rank": 99,
   "home_short": "Boise St",
   "in_play": true,
@@ -338,13 +342,13 @@
   ],
   "line_home": [
    8.0,
-   9.0
+   10.0
   ],
   "neutral": false,
   "period": 2,
-  "poss": "home",
-  "redzone": true,
-  "spot": "SDSU 8",
+  "poss": null,
+  "redzone": false,
+  "spot": "SDSU 25",
   "state": "ID",
   "status": "In Progress",
   "venue": "Albertsons Stadium"
@@ -399,21 +403,21 @@
  },
  "b1917ee07022b77bfd3b3d8be9123f28": {
   "away_abbr": "JXST",
-  "away_r": "17",
+  "away_r": "20",
   "away_rank": 99,
   "away_short": "Jax State",
   "city": "Lynchburg",
-  "clock": "0:03",
+  "clock": "0:00",
   "conf_comp": false,
-  "detail": "0:03 - 4th",
+  "detail": "Final",
   "down": null,
   "espn_id": "401869535",
-  "final": false,
+  "final": true,
   "home_abbr": "LIB",
   "home_r": "17",
   "home_rank": 99,
   "home_short": "Liberty",
-  "in_play": true,
+  "in_play": false,
   "leaders": [
    {
     "cat": "PASS",
@@ -452,7 +456,7 @@
   "redzone": false,
   "spot": null,
   "state": "VA",
-  "status": "In Progress",
+  "status": "Final",
   "venue": "Williams Stadium (VA)"
  },
  "ea19c798fc1f9c5f8c38a3a60be9448f": {
@@ -557,10 +561,10 @@
   "away_rank": 9,
   "away_short": "Texas Tech",
   "city": "Arlington",
-  "clock": "12:03",
+  "clock": "8:59",
   "conf_comp": false,
-  "detail": "12:03 - 2nd",
-  "down": null,
+  "detail": "8:59 - 2nd",
+  "down": "1st & 10 at TTU 17",
   "espn_id": "401869533",
   "final": false,
   "home_abbr": "UTAH",
@@ -583,9 +587,9 @@
    },
    {
     "cat": "REC",
-    "team": "away",
-    "val": "1 REC, 43 YDS",
-    "who": "C. Eakin"
+    "team": "home",
+    "val": "2 REC, 47 YDS, 1 TD",
+    "who": "C. Whittemore"
    }
   ],
   "line_away": [
@@ -598,9 +602,9 @@
   ],
   "neutral": true,
   "period": 2,
-  "poss": null,
+  "poss": "away",
   "redzone": false,
-  "spot": null,
+  "spot": "TTU 17",
   "state": "TX",
   "status": "In Progress",
   "venue": "AT&T Stadium"
