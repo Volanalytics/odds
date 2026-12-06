@@ -59,14 +59,14 @@
  },
  "12e7bc89aa0d4e8b7670d859e27b4aa2": {
   "away_abbr": "UNT",
-  "away_r": "20",
+  "away_r": "28",
   "away_rank": 99,
   "away_short": "North Texas",
   "city": "San Antonio",
-  "clock": "2:40",
+  "clock": "1:07",
   "conf_comp": false,
-  "detail": "2:40 - 3rd",
-  "down": "1st & 10 at UTSA 24",
+  "detail": "1:07 - 3rd",
+  "down": null,
   "espn_id": "401869532",
   "final": false,
   "home_abbr": "UTSA",
@@ -97,7 +97,7 @@
   "line_away": [
    7.0,
    3.0,
-   10.0
+   18.0
   ],
   "line_home": [
    7.0,
@@ -106,9 +106,9 @@
   ],
   "neutral": false,
   "period": 3,
-  "poss": "away",
-  "redzone": false,
-  "spot": "UTSA 24",
+  "poss": null,
+  "redzone": true,
+  "spot": null,
   "state": "TX",
   "status": "In Progress",
   "venue": "Alamodome"
@@ -293,10 +293,10 @@
   "away_rank": 14,
   "away_short": "UCLA",
   "city": "Indianapolis",
-  "clock": "0:00",
+  "clock": "12:39",
   "conf_comp": false,
-  "detail": "End of 3rd",
-  "down": "2nd & 10 at IU 5",
+  "detail": "12:39 - 4th",
+  "down": "3rd & 8 at UCLA 40",
   "espn_id": "401869534",
   "final": false,
   "home_abbr": "IU",
@@ -308,13 +308,13 @@
    {
     "cat": "PASS",
     "team": "away",
-    "val": "15/26, 76 YDS",
+    "val": "15/27, 76 YDS",
     "who": "T. Dieffenbach"
    },
    {
     "cat": "RUSH",
     "team": "away",
-    "val": "14 CAR, 114 YDS, 1 TD",
+    "val": "15 CAR, 116 YDS, 1 TD",
     "who": "W. Knight"
    },
    {
@@ -327,18 +327,20 @@
   "line_away": [
    7.0,
    7.0,
+   0.0,
    0.0
   ],
   "line_home": [
    3.0,
    14.0,
-   7.0
+   7.0,
+   0.0
   ],
   "neutral": true,
-  "period": 3,
-  "poss": "home",
+  "period": 4,
+  "poss": "away",
   "redzone": false,
-  "spot": "IU 5",
+  "spot": "UCLA 40",
   "state": "IN",
   "status": "In Progress",
   "venue": "Lucas Oil Stadium"
