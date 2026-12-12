@@ -1,0 +1,56 @@
+name: watchdog
+
+# Checks the LIVE site's age from outside the poll pipeline, so it catches what
+# poll.yml can't report about itself: a deploy stuck in "Waiting", or the
+# external scheduler no longer dispatching. Posts to the same Discord webhook.
+#
+# GitHub's scheduler can run this late, which only delays an alert; it can't
+# cause a false one, because staleness is measured from the site's own stamp.
+on:
+  schedule:
+    - cron: "*/20 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Deliberately NOT the poll-odds group: a stuck poll run must not be able to
+# queue up the job that's meant to report it.
+concurrency:
+  group: watchdog
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout: |
+            watchdog.py
+            discord_notify.py
+          sparse-checkout-cone-mode: false
+
+      # Caches are immutable per key, so each run saves under a new key and
+      # the next run restores the newest one by prefix. That's how "already
+      # alerted" survives between runs without committing to the repo.
+      - uses: actions/cache/restore@v4
+        with:
+          path: .watchdog
+          key: watchdog-${{ github.run_id }}
+          restore-keys: watchdog-
+
+      - name: Check site age
+        env:
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+          STALE_MINUTES: "45"
+          REMIND_HOURS: "3"
+        run: python3 watchdog.py
+
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: .watchdog
+          key: watchdog-${{ github.run_id }}
