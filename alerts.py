@@ -74,6 +74,16 @@ def market_kind(market):
         return "point"
     return None
 
+# Short labels matching the board's BOL / K tags. Unknown books fall back to
+# their API key rather than disappearing.
+BOOK_LABEL = {"betonlineag": "BOL", "kalshi": "K"}
+DEFAULT_BOOK = "betonlineag"     # records written before "book" existed
+
+
+def book_of(rec):
+    return rec.get("book") or DEFAULT_BOOK
+
+
 def labels_for(sport):
     return {k: v for k, v in sports.cfg(sport)["columns"]}
 
@@ -284,9 +294,14 @@ def scan(sport, dry_run=False):
     seeding    = state is None          # first run: record, don't send
     state      = state or {}
 
+    # The book MUST be part of the key. Without it BetOnline and Kalshi quotes
+    # for the same side interleave in one sequence, and the gap between the
+    # two books reads as a move: WPG@MIN "6 -> 6.5" was BOL 6 -112 and K 6.5
+    # +117 eight seconds apart, then the reverse on the next poll.
     by_side = defaultdict(list)
     for r in load_records(sport):
-        by_side[(r["event_id"], r["market"], r["outcome"], r["desc"])].append(r)
+        by_side[(r["event_id"], r["market"], r["outcome"], r["desc"],
+                 book_of(r))].append(r)
 
     alerts, new_state = [], dict(state)
 
@@ -294,6 +309,17 @@ def scan(sport, dry_run=False):
         seq.sort(key=lambda r: r["ts"])
         skey = "|".join(key)
         prior = state.get(skey) or {}
+        # Migration from the book-less key: a side the old state already
+        # tracked gets seeded silently, or the first run after this change
+        # would replay two days of moves for every side at once. A side with
+        # no old entry either is genuinely new and alerts normally.
+        old_key = "|".join(key[:4])
+        if not prior and old_key in state:
+            new_state.pop(old_key, None)
+            new_state[skey] = {"ts": seq[-1]["ts"],
+                               "point": seq[-1]["point"],
+                               "price": seq[-1]["price"]}
+            continue
         # Tolerate the older state format, which stored a bare timestamp.
         if isinstance(prior, str):
             prior = {"ts": prior}
@@ -334,6 +360,9 @@ def scan(sport, dry_run=False):
                         ev["away"]: away, ev["home"]: home}
                 alerts.append({
                     "ts": cur["ts"], "why": why, "sport": sports.cfg(sport)["label"],
+                    "book": BOOK_LABEL.get(key[4], key[4]),
+                    # Started before this price was seen = an in-game move.
+                    "live": cur["ts"] >= ev["commence_time"],
                     "game": f"{away}@{home}",
                     "start": ev["commence_time"],
                     "market": LABEL.get(cur["market"], cur["market"]),
@@ -346,6 +375,12 @@ def scan(sport, dry_run=False):
 
         new_state[skey] = {"ts": seq[-1]["ts"],
                            "point": anchor["point"], "price": anchor["price"]}
+
+    # Book-less keys from the old format that no current side claimed are
+    # games past the lookback window; drop them so the file doesn't carry
+    # both formats forever.
+    for k in [k for k in new_state if k.count("|") == 3]:
+        del new_state[k]
 
     if not dry_run:
         os.makedirs(os.path.join(DATA_DIR, sport), exist_ok=True)
@@ -388,7 +423,8 @@ def main():
 
     for a in shown:
         print(f"    [{a['why']:>6}] {a['sport']:<6} {a['game']:<12} "
-              f"{a['market']:<7} {a['side']:<12} {a['from']} -> {a['to']}")
+              f"{a['market']:<7} {a['side']:<12} {a['book']:<4} "
+              f"{a['from']} -> {a['to']}{'  LIVE' if a['live'] else ''}")
 
     body_path = os.path.join(DATA_DIR, "alert_body.txt")
     if os.path.exists(body_path) and not args.dry_run:
@@ -400,10 +436,18 @@ def main():
 
     lines = []
     for a in shown:
+        # Day only when it differs from the alert's: "start 12:10 PM" on a
+        # game that's tomorrow reads as a game already in progress.
+        st, at = (parse_iso(x).astimezone(LOCAL_TZ) for x in (a["start"], a["ts"]))
+        start = (local(a["start"]) if st.date() == at.date()
+                 else f"{st:%a} {local(a['start'])}")
+        when = (f"LIVE (started {start})" if a["live"]
+                else f"(start {start})")
         lines.append(
-            f"[{a['why']}] {a['sport']}  {a['game']}  {a['market']} {a['side']}\n"
+            f"[{a['why']}] {a['sport']}  {a['game']}  {a['market']} {a['side']}"
+            f"  · {a['book']}{'  · LIVE' if a['live'] else ''}\n"
             f"        {a['from']}  ->  {a['to']}    at {local(a['ts'])}"
-            f"    (start {local(a['start'])})\n")
+            f"    {when}\n")
     if truncated:
         lines.append(f"\n...and {len(alerts) - MAX_ALERTS} more, not shown.\n")
 
