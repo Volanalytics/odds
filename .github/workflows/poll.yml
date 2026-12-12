@@ -42,6 +42,9 @@ concurrency:
 jobs:
   poll:
     runs-on: ubuntu-latest
+    # A normal run is ~45s. A hung API call would otherwise hold the poll-odds
+    # concurrency slot for GitHub's 6-hour default and queue every run behind it.
+    timeout-minutes: 15
     outputs:
       changed: ${{ steps.commit.outputs.changed }}
     steps:
@@ -162,6 +165,20 @@ jobs:
           subject: "Line moves: ${{ steps.alerts.outputs.subject }}"
           body: file://data/alert_body.txt
 
+      # Same alert, same body file, to Discord. Independent of the mail step:
+      # either can fail without stopping the other or the commit. A missing
+      # DISCORD_WEBHOOK secret just prints a note and skips.
+      - name: Send alert to Discord
+        if: steps.alerts.outputs.count != '0' && steps.alerts.outputs.count != ''
+        continue-on-error: true
+        env:
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+          SUBJECT: ${{ steps.alerts.outputs.subject }}
+        run: >
+          python discord_notify.py
+          --title "Line moves: $SUBJECT"
+          --file data/alert_body.txt
+
       - name: Commit
         id: commit
         run: |
@@ -221,9 +238,36 @@ jobs:
     needs: poll
     if: needs.poll.outputs.changed == 'true'
     runs-on: ubuntu-latest
+    # This is the job that sat in "Waiting" for six hours on 9/23 and froze
+    # the board. A deploy takes ~30s; past 10 minutes it isn't coming, so fail
+    # and free the concurrency slot for the next run.
+    timeout-minutes: 10
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  # Pings Discord when poll or deploy fails, times out, or is cancelled.
+  # A skipped deploy (nothing changed) is not a failure and stays quiet.
+  # Note: a job stuck in "Waiting" for an environment approval doesn't count
+  # against timeout-minutes -- watchdog.yml is what catches that case.
+  notify-failure:
+    needs: [poll, deploy]
+    if: failure() || cancelled()
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Post to Discord
+        env:
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+          POLL: ${{ needs.poll.result }}
+          DEPLOY: ${{ needs.deploy.result }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          [ -z "$DISCORD_WEBHOOK" ] && { echo "no webhook set"; exit 0; }
+          MSG="⚠️ **Odds board run failed** (poll: $POLL, deploy: $DEPLOY)\n<$RUN_URL>"
+          curl -sS -o /dev/null -w "%{http_code}\n" \
+            -H "Content-Type: application/json" \
+            -d "{\"content\":\"$MSG\"}" "$DISCORD_WEBHOOK"
