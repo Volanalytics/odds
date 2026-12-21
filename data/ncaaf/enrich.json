@@ -1379,10 +1379,10 @@
   "away_rank": 99,
   "away_short": "W Michigan",
   "city": "Boise",
-  "clock": "14:31",
+  "clock": "12:11",
   "conf_comp": false,
-  "detail": "14:31 - 1st",
-  "down": "1st & 10 at TXST 34",
+  "detail": "12:11 - 1st",
+  "down": null,
   "espn_id": "401874408",
   "final": false,
   "home_abbr": "TXST",
@@ -1390,7 +1390,26 @@
   "home_rank": 99,
   "home_short": "Texas St",
   "in_play": true,
-  "leaders": [],
+  "leaders": [
+   {
+    "cat": "PASS",
+    "team": "home",
+    "val": "1/1, 6 YDS",
+    "who": "B. Jackson"
+   },
+   {
+    "cat": "RUSH",
+    "team": "away",
+    "val": "1 CAR, 4 YDS",
+    "who": "M. Reynolds"
+   },
+   {
+    "cat": "REC",
+    "team": "home",
+    "val": "1 REC, 6 YDS",
+    "who": "D. Crowe"
+   }
+  ],
   "line_away": [
    0.0
   ],
@@ -1399,9 +1418,9 @@
   ],
   "neutral": true,
   "period": 1,
-  "poss": null,
+  "poss": "away",
   "redzone": false,
-  "spot": "TXST 34",
+  "spot": null,
   "state": "ID",
   "status": "In Progress",
   "venue": "Albertsons Stadium"
