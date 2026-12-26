@@ -61,6 +61,12 @@ CENT_THRESHOLD = 10        # moneyline cents that count as a real move
 LOOKBACK_DAYS  = 2         # day files to scan
 MAX_ALERTS     = 40        # cap one email; beyond this something is wrong
 
+# The Discord bot reads this small file from the published site and posts each
+# alert to its sport's channel and to anyone following that team or game.
+FEED_PATH  = os.path.join(os.environ.get("ODDS_SITE_DIR", "site"), "alerts.json")
+FEED_HOURS = 3
+FEED_MAX   = 400
+
 def market_kind(market):
     """
     Point market or money market, derived from the key rather than a list.
@@ -364,6 +370,9 @@ def scan(sport, dry_run=False):
                     # Started before this price was seen = an in-game move.
                     "live": cur["ts"] >= ev["commence_time"],
                     "game": f"{away}@{home}",
+                    # The Discord bot matches followers on these.
+                    "sid": sport, "event_id": key[0],
+                    "away": away, "home": home,
                     "start": ev["commence_time"],
                     "market": LABEL.get(cur["market"], cur["market"]),
                     "side": label_for(cur, nmap),
@@ -392,6 +401,27 @@ def scan(sport, dry_run=False):
     return alerts, seeding
 
 
+def write_feed(alerts):
+    """
+    Add this run's alerts to site/alerts.json for the Discord bot.
+
+    "at" is the run's own time, shared by the whole batch: the bot remembers
+    the newest one it has handled. Untouched when nothing fired, so a quiet run
+    doesn't create a commit.
+    """
+    if not alerts:
+        return
+    now = int(datetime.now(timezone.utc).timestamp())
+    old = (read_json(FEED_PATH, {}) or {}).get("alerts", [])
+    keep = [a for a in old if a.get("at", 0) > now - FEED_HOURS * 3600]
+    new = [{**a, "at": now} for a in alerts]
+    os.makedirs(os.path.dirname(FEED_PATH) or ".", exist_ok=True)
+    tmp = FEED_PATH + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump({"alerts": (new + keep)[:FEED_MAX]}, f, separators=(",", ":"))
+    os.replace(tmp, FEED_PATH)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
@@ -418,6 +448,8 @@ def main():
     # One email covering every sport rather than one per league; a stream of
     # single-sport mails is how an alert channel gets muted.
     alerts.sort(key=lambda a: a["ts"], reverse=True)
+    if not args.dry_run:
+        write_feed(alerts)
     truncated = len(alerts) > MAX_ALERTS
     shown = alerts[:MAX_ALERTS]
 
