@@ -563,17 +563,17 @@
   "away_rank": 99,
   "away_short": "James Madison",
   "city": "Boston",
-  "clock": "1:00",
+  "clock": "0:00",
   "conf_comp": false,
-  "detail": "1:00 - 4th",
-  "down": "3rd & 8 at PITT 26",
+  "detail": "Final",
+  "down": null,
   "espn_id": "401874418",
-  "final": false,
+  "final": true,
   "home_abbr": "PITT",
   "home_r": "17",
   "home_rank": 99,
   "home_short": "Pitt",
-  "in_play": true,
+  "in_play": false,
   "leaders": [
    {
     "cat": "PASS",
@@ -608,11 +608,11 @@
   ],
   "neutral": true,
   "period": 4,
-  "poss": "away",
+  "poss": null,
   "redzone": false,
-  "spot": "PITT 26",
+  "spot": null,
   "state": "MA",
-  "status": "In Progress",
+  "status": "Final",
   "venue": "Fenway Park"
  },
  "5baeead62b33b3045724e68cfa228992": {
@@ -669,46 +669,50 @@
   "away_rank": 99,
   "away_short": "Marshall",
   "city": "Mobile",
-  "clock": "0:00",
+  "clock": "12:50",
   "conf_comp": false,
-  "detail": "12/26 - 5:30 PM EST",
-  "down": null,
+  "detail": "12:50 - 1st",
+  "down": "3rd & 8 at MRSH 44",
   "espn_id": "401874420",
   "final": false,
   "home_abbr": "CMU",
   "home_r": "0",
   "home_rank": 99,
   "home_short": "C Michigan",
-  "in_play": false,
+  "in_play": true,
   "leaders": [
    {
     "cat": "PASS",
-    "team": "away",
-    "val": "1495 YDS, 9 TD, 5 INT",
-    "who": "C. Del Rio-Wilson"
+    "team": "home",
+    "val": "2/2, 10 YDS",
+    "who": "M. Beamon"
    },
    {
     "cat": "RUSH",
     "team": "home",
-    "val": "128 CAR, 618 YDS, 4 TD",
-    "who": "A. Flores"
+    "val": "2 CAR, 28 YDS",
+    "who": "J. Clerveaux"
    },
    {
     "cat": "REC",
-    "team": "away",
-    "val": "36 REC, 483 YDS, 5 TD",
-    "who": "X. Turner-Bradshaw"
+    "team": "home",
+    "val": "1 REC, 6 YDS",
+    "who": "Team"
    }
   ],
-  "line_away": [],
-  "line_home": [],
+  "line_away": [
+   0.0
+  ],
+  "line_home": [
+   0.0
+  ],
   "neutral": true,
-  "period": 0,
-  "poss": null,
+  "period": 1,
+  "poss": "home",
   "redzone": false,
-  "spot": null,
+  "spot": "MRSH 44",
   "state": "AL",
-  "status": "Scheduled",
+  "status": "In Progress",
   "venue": "Hancock Whitney Stadium"
  },
  "6c1917fc0261e4f15e82c480e4eccedc": {
@@ -967,10 +971,10 @@
   "away_rank": 99,
   "away_short": "Illinois",
   "city": "Charlotte",
-  "clock": "5:22",
+  "clock": "2:16",
   "conf_comp": false,
-  "detail": "5:22 - 3rd",
-  "down": "1st & 10 at UNC 44",
+  "detail": "2:16 - 3rd",
+  "down": "2nd & 9 at UNC 17",
   "espn_id": "401874419",
   "final": false,
   "home_abbr": "UNC",
@@ -982,13 +986,13 @@
    {
     "cat": "PASS",
     "team": "away",
-    "val": "16/19, 192 YDS, 2 TD",
+    "val": "18/21, 209 YDS, 2 TD",
     "who": "D. Eisenmenger"
    },
    {
     "cat": "RUSH",
     "team": "away",
-    "val": "18 CAR, 56 YDS",
+    "val": "20 CAR, 60 YDS",
     "who": "J. Anderson"
    },
    {
@@ -1011,8 +1015,8 @@
   "neutral": true,
   "period": 3,
   "poss": "away",
-  "redzone": false,
-  "spot": "UNC 44",
+  "redzone": true,
+  "spot": "UNC 17",
   "state": "NC",
   "status": "In Progress",
   "venue": "Bank of America Stadium"
