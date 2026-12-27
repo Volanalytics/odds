@@ -331,7 +331,11 @@ def scan(sport, dry_run=False):
             prior = {"ts": prior}
         last_seen = prior.get("ts")
 
-        if seeding or len(seq) < 2:
+        # A side we already hold an anchor for can be judged on one record:
+        # older ones drop out of the lookback window while the anchor stays.
+        anchored = "price" in prior
+
+        if seeding or (len(seq) < 2 and not anchored):
             new_state[skey] = {"ts": seq[-1]["ts"],
                                "point": seq[-1]["point"],
                                "price": seq[-1]["price"]}
@@ -352,12 +356,15 @@ def scan(sport, dry_run=False):
         # Anchor: the last price reported, falling back to the oldest record
         # we hold when this side has never alerted.
         anchor = ({"point": prior["point"], "price": prior["price"]}
-                  if "price" in prior else
+                  if anchored else
                   {"point": seq[0]["point"], "price": seq[0]["price"]})
 
-        for cur in seq[1:]:
+        for cur in (seq if anchored else seq[1:]):
             if last_seen and cur["ts"] <= last_seen:
-                anchor = {"point": cur["point"], "price": cur["price"]}
+                # Already examined. Leave a saved anchor alone: moving it here
+                # restarted the count every run, so slow drift never alerted.
+                if not anchored:
+                    anchor = {"point": cur["point"], "price": cur["price"]}
                 continue
             why = classify(anchor, cur, watched, conf)
             if why:
