@@ -275,10 +275,10 @@
   "away_rank": 99,
   "away_short": "SMU",
   "city": "El Paso",
-  "clock": "0:00",
+  "clock": "15:00",
   "conf_comp": false,
-  "detail": "Halftime",
-  "down": null,
+  "detail": "15:00 - 3rd",
+  "down": "2nd & 9 at UCLA 26",
   "espn_id": "401874396",
   "final": false,
   "home_abbr": "UCLA",
@@ -296,7 +296,7 @@
    {
     "cat": "RUSH",
     "team": "home",
-    "val": "11 CAR, 43 YDS, 1 TD",
+    "val": "12 CAR, 44 YDS, 1 TD",
     "who": "J. Thomas"
    },
    {
@@ -308,19 +308,21 @@
   ],
   "line_away": [
    0.0,
+   0.0,
    0.0
   ],
   "line_home": [
    7.0,
-   10.0
+   10.0,
+   0.0
   ],
   "neutral": true,
-  "period": 2,
-  "poss": null,
+  "period": 3,
+  "poss": "home",
   "redzone": false,
-  "spot": null,
+  "spot": "UCLA 26",
   "state": "TX",
-  "status": "Halftime",
+  "status": "In Progress",
   "venue": "Sun Bowl"
  },
  "500a7e732e1d2743b1e412c987f7a7be": {
@@ -527,14 +529,14 @@
  },
  "6fb5560b2b032d7240a494cbc5000df2": {
   "away_abbr": "USC",
-  "away_r": "0",
+  "away_r": "7",
   "away_rank": 12,
   "away_short": "USC",
   "city": "Las Vegas",
   "clock": "5:10",
   "conf_comp": false,
   "detail": "5:10 - 1st",
-  "down": "2nd & Goal at MISS 1",
+  "down": "1st & 10 at MISS 25",
   "espn_id": "401874430",
   "final": false,
   "home_abbr": "MISS",
@@ -563,16 +565,16 @@
    }
   ],
   "line_away": [
-   0.0
+   7.0
   ],
   "line_home": [
    0.0
   ],
   "neutral": true,
   "period": 1,
-  "poss": "away",
-  "redzone": true,
-  "spot": "MISS 1",
+  "poss": null,
+  "redzone": false,
+  "spot": "MISS 25",
   "state": "NV",
   "status": "In Progress",
   "venue": "Allegiant Stadium"
